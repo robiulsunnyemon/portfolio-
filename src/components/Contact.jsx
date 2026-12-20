@@ -53,18 +53,18 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="py-24 bg-slate-900/30 border-t border-slate-800/80 relative">
+    <section id="contact" className="py-24 bg-[#f6faf9] border-t border-[#094340]/10 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Header */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-950/70 border border-rose-500/30 text-rose-300 text-xs font-semibold uppercase tracking-wider">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0e534f]/10 border border-[#0e534f]/20 text-[#094340] text-xs font-semibold uppercase tracking-wider">
             <MessageSquare className="w-3.5 h-3.5" /> Get in Touch
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
             Let's Build Something <span className="glow-gradient-text">Exceptional Together</span>
           </h2>
-          <p className="text-base text-slate-400">
+          <p className="text-base text-slate-600">
             Whether you want to discuss mobile app architecture, offline-first sync solutions, backend scalability, or collaboration opportunities.
           </p>
         </div>
@@ -74,22 +74,22 @@ export default function Contact() {
           {/* Left Column: Direct Info & Social Cards */}
           <div className="lg:col-span-5 space-y-6">
             
-            <div className="glass-card rounded-2xl p-6 sm:p-7 border border-slate-800 space-y-6">
-              <h3 className="text-xl font-bold text-white tracking-tight">
+            <div className="glass-card rounded-2xl p-6 sm:p-7 space-y-6">
+              <h3 className="text-xl font-bold text-slate-900 tracking-tight">
                 Contact Information
               </h3>
 
               {/* Email Card with Copy Button */}
-              <div className="p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex items-center justify-between gap-3">
+              <div className="p-4 rounded-xl bg-[#f4f9f8] border border-[#094340]/12 flex items-center justify-between gap-3">
                 <div className="flex items-center gap-3 overflow-hidden">
-                  <div className="w-10 h-10 rounded-lg bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 shrink-0">
+                  <div className="w-10 h-10 rounded-lg primary-gradient-bg flex items-center justify-center text-white shrink-0 shadow-sm shadow-[#094340]/20">
                     <Mail className="w-5 h-5" />
                   </div>
                   <div className="overflow-hidden">
-                    <p className="text-xs text-slate-400 font-medium">Direct Email</p>
+                    <p className="text-xs text-slate-500 font-medium">Direct Email</p>
                     <a 
                       href={`mailto:${personalInfo.email}`}
-                      className="text-sm font-semibold text-white hover:text-rose-400 transition-colors truncate block"
+                      className="text-sm font-semibold text-slate-900 hover:text-[#0e534f] transition-colors truncate block"
                     >
                       {personalInfo.email}
                     </a>
@@ -98,11 +98,11 @@ export default function Contact() {
 
                 <button
                   onClick={copyEmail}
-                  className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors shrink-0"
+                  className="p-2 rounded-lg bg-white hover:bg-[#0e534f]/10 text-[#094340] border border-[#094340]/15 transition-colors shrink-0"
                   title="Copy email"
                 >
                   {copied ? (
-                    <Check className="w-4 h-4 text-emerald-400" />
+                    <Check className="w-4 h-4 text-emerald-600" />
                   ) : (
                     <Copy className="w-4 h-4" />
                   )}
@@ -110,38 +110,38 @@ export default function Contact() {
               </div>
 
               {/* Location & Current Workplace */}
-              <div className="space-y-3 text-sm text-slate-300">
+              <div className="space-y-3 text-sm text-slate-700">
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-slate-800/80 flex items-center justify-center text-slate-400 shrink-0">
-                    <Building2 className="w-4 h-4 text-rose-400" />
+                  <div className="w-8 h-8 rounded-lg bg-[#0e534f]/10 border border-[#0e534f]/15 flex items-center justify-center shrink-0">
+                    <Building2 className="w-4 h-4 text-[#0e534f]" />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 block">Current Workplace</span>
-                    <span className="font-semibold text-white">{personalInfo.role} @ {personalInfo.company}</span>
+                    <span className="text-xs text-slate-500 block">Current Workplace</span>
+                    <span className="font-semibold text-slate-900">{personalInfo.role} @ {personalInfo.company}</span>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-slate-800/80 flex items-center justify-center text-slate-400 shrink-0">
-                    <MapPin className="w-4 h-4 text-orange-400" />
+                  <div className="w-8 h-8 rounded-lg bg-[#0e534f]/10 border border-[#0e534f]/15 flex items-center justify-center shrink-0">
+                    <MapPin className="w-4 h-4 text-[#0e534f]" />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 block">Based in</span>
-                    <span className="font-semibold text-white">{personalInfo.location}</span>
+                    <span className="text-xs text-slate-500 block">Based in</span>
+                    <span className="font-semibold text-slate-900">{personalInfo.location}</span>
                   </div>
                 </div>
 
                 <div className="flex items-center gap-3">
-                  <div className="w-8 h-8 rounded-lg bg-slate-800/80 flex items-center justify-center text-slate-400 shrink-0">
-                    <Package className="w-4 h-4 text-amber-400" />
+                  <div className="w-8 h-8 rounded-lg bg-[#0e534f]/10 border border-[#0e534f]/15 flex items-center justify-center shrink-0">
+                    <Package className="w-4 h-4 text-[#0e534f]" />
                   </div>
                   <div>
-                    <span className="text-xs text-slate-400 block">Pub.dev Publisher</span>
+                    <span className="text-xs text-slate-500 block">Pub.dev Publisher</span>
                     <a 
                       href={personalInfo.publisherUrl} 
                       target="_blank" 
                       rel="noreferrer"
-                      className="font-semibold text-rose-400 hover:underline"
+                      className="font-semibold text-[#0e534f] hover:underline"
                     >
                       {personalInfo.publisher}
                     </a>
@@ -150,8 +150,8 @@ export default function Contact() {
               </div>
 
               {/* Social Link Buttons */}
-              <div className="pt-4 border-t border-slate-800">
-                <p className="text-xs uppercase font-semibold text-slate-400 tracking-wider mb-3">
+              <div className="pt-4 border-t border-[#094340]/10">
+                <p className="text-xs uppercase font-semibold text-slate-500 tracking-wider mb-3">
                   Developer Profiles & Blogs
                 </p>
                 <div className="grid grid-cols-2 gap-2.5">
@@ -159,9 +159,9 @@ export default function Contact() {
                     href={personalInfo.socials.github}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-slate-700 text-xs font-semibold text-slate-300 hover:text-white transition-all hover:bg-slate-850"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-[#f4f9f8] border border-[#094340]/12 hover:border-[#0e534f] text-xs font-semibold text-slate-700 hover:text-[#094340] transition-all hover:bg-[#e8f3f1]"
                   >
-                    <GithubIcon className="w-4 h-4 text-slate-400" />
+                    <GithubIcon className="w-4 h-4 text-[#0e534f]" />
                     <span>GitHub</span>
                   </a>
 
@@ -169,9 +169,9 @@ export default function Contact() {
                     href={personalInfo.socials.pubDev}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-xs font-semibold text-cyan-400 hover:text-cyan-300 transition-all hover:bg-slate-850"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-[#f4f9f8] border border-[#094340]/12 hover:border-[#0e534f] text-xs font-semibold text-slate-700 hover:text-[#094340] transition-all hover:bg-[#e8f3f1]"
                   >
-                    <Package className="w-4 h-4" />
+                    <Package className="w-4 h-4 text-[#0e534f]" />
                     <span>Pub.dev</span>
                   </a>
 
@@ -179,9 +179,9 @@ export default function Contact() {
                     href={personalInfo.socials.linkedin}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-500/40 text-xs font-semibold text-blue-400 hover:text-blue-300 transition-all hover:bg-slate-850"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-[#f4f9f8] border border-[#094340]/12 hover:border-[#0e534f] text-xs font-semibold text-slate-700 hover:text-[#094340] transition-all hover:bg-[#e8f3f1]"
                   >
-                    <LinkedinIcon className="w-4 h-4" />
+                    <LinkedinIcon className="w-4 h-4 text-[#0e534f]" />
                     <span>LinkedIn</span>
                   </a>
 
@@ -189,9 +189,9 @@ export default function Contact() {
                     href={personalInfo.socials.hashnode}
                     target="_blank"
                     rel="noreferrer"
-                    className="flex items-center gap-2 p-2.5 rounded-xl bg-slate-900 border border-slate-800 hover:border-blue-400/40 text-xs font-semibold text-slate-300 hover:text-white transition-all hover:bg-slate-850"
+                    className="flex items-center gap-2 p-2.5 rounded-xl bg-[#f4f9f8] border border-[#094340]/12 hover:border-[#0e534f] text-xs font-semibold text-slate-700 hover:text-[#094340] transition-all hover:bg-[#e8f3f1]"
                   >
-                    <BookOpen className="w-4 h-4 text-blue-400" />
+                    <BookOpen className="w-4 h-4 text-[#0e534f]" />
                     <span>Hashnode</span>
                   </a>
                 </div>
@@ -203,21 +203,21 @@ export default function Contact() {
 
           {/* Right Column: Contact Form */}
           <div className="lg:col-span-7">
-            <div className="glass-card rounded-2xl p-6 sm:p-8 border border-slate-800">
-              <h3 className="text-xl font-bold text-white tracking-tight mb-2">
+            <div className="glass-card rounded-2xl p-6 sm:p-8">
+              <h3 className="text-xl font-bold text-slate-900 tracking-tight mb-2">
                 Send a Message
               </h3>
-              <p className="text-xs sm:text-sm text-slate-400 mb-6">
+              <p className="text-xs sm:text-sm text-slate-600 mb-6">
                 Have a project inquiry, package feedback, or job opportunity? Drop a note below.
               </p>
 
               {isSubmitted ? (
-                <div className="p-6 rounded-2xl bg-emerald-950/40 border border-emerald-500/40 text-center space-y-3 animate-in fade-in duration-300">
-                  <div className="w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center mx-auto">
+                <div className="p-6 rounded-2xl bg-[#0e534f]/8 border border-[#0e534f]/25 text-center space-y-3 animate-in fade-in duration-300">
+                  <div className="w-12 h-12 rounded-full primary-gradient-bg text-white flex items-center justify-center mx-auto">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
-                  <h4 className="text-lg font-bold text-white">Thank you!</h4>
-                  <p className="text-sm text-slate-300">
+                  <h4 className="text-lg font-bold text-slate-900">Thank you!</h4>
+                  <p className="text-sm text-slate-600">
                     Your message has been received. Robiul Suny will get back to you shortly.
                   </p>
                 </div>
@@ -225,7 +225,7 @@ export default function Contact() {
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
-                      <label className="block text-xs font-medium text-slate-300 mb-1.5">
+                      <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                         Your Name *
                       </label>
                       <input
@@ -235,12 +235,12 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         placeholder="e.g. Alex Rahman"
-                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-800 focus:border-rose-500 focus:ring-1 focus:ring-rose-500 text-sm text-white placeholder-slate-500 transition-colors outline-hidden"
+                        className="w-full px-4 py-2.5 rounded-xl bg-[#f8fbfa] border border-[#094340]/15 focus:border-[#0e534f] focus:ring-2 focus:ring-[#0e534f]/15 text-sm text-slate-900 placeholder-slate-400 transition-colors outline-hidden"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-medium text-slate-300 mb-1.5">
+                      <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                         Your Email *
                       </label>
                       <input
@@ -250,13 +250,13 @@ export default function Contact() {
                         onChange={handleChange}
                         required
                         placeholder="alex@company.com"
-                        className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-800 focus:border-rose-500 focus:ring-1 focus:ring-rose-500 text-sm text-white placeholder-slate-500 transition-colors outline-hidden"
+                        className="w-full px-4 py-2.5 rounded-xl bg-[#f8fbfa] border border-[#094340]/15 focus:border-[#0e534f] focus:ring-2 focus:ring-[#0e534f]/15 text-sm text-slate-900 placeholder-slate-400 transition-colors outline-hidden"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <label className="block text-xs font-medium text-slate-300 mb-1.5">
+                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                       Subject
                     </label>
                     <input
@@ -265,12 +265,12 @@ export default function Contact() {
                       value={formData.subject}
                       onChange={handleChange}
                       placeholder="e.g. Flutter Mobile Architecture Consultation"
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-800 focus:border-rose-500 focus:ring-1 focus:ring-rose-500 text-sm text-white placeholder-slate-500 transition-colors outline-hidden"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#f8fbfa] border border-[#094340]/15 focus:border-[#0e534f] focus:ring-2 focus:ring-[#0e534f]/15 text-sm text-slate-900 placeholder-slate-400 transition-colors outline-hidden"
                     />
                   </div>
 
                   <div>
-                    <label className="block text-xs font-medium text-slate-300 mb-1.5">
+                    <label className="block text-xs font-semibold text-slate-700 mb-1.5">
                       Message *
                     </label>
                     <textarea
@@ -280,14 +280,14 @@ export default function Contact() {
                       onChange={handleChange}
                       required
                       placeholder="Hi Robiul, I would like to discuss..."
-                      className="w-full px-4 py-2.5 rounded-xl bg-slate-900/90 border border-slate-800 focus:border-rose-500 focus:ring-1 focus:ring-rose-500 text-sm text-white placeholder-slate-500 transition-colors outline-hidden resize-none"
+                      className="w-full px-4 py-2.5 rounded-xl bg-[#f8fbfa] border border-[#094340]/15 focus:border-[#0e534f] focus:ring-2 focus:ring-[#0e534f]/15 text-sm text-slate-900 placeholder-slate-400 transition-colors outline-hidden resize-none"
                     ></textarea>
                   </div>
 
                   <button
                     type="submit"
                     disabled={isSending}
-                    className="btn-sunset w-full py-3 px-6 rounded-xl text-white font-semibold text-sm shadow-lg shadow-rose-950/40 hover:shadow-rose-900/50 transition-all flex items-center justify-center gap-2 disabled:opacity-50"
+                    className="btn-sunset w-full py-3 px-6 rounded-xl text-white font-semibold text-sm transition-all flex items-center justify-center gap-2 disabled:opacity-50"
                   >
                     {isSending ? (
                       <span>Sending...</span>

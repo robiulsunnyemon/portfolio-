@@ -30,7 +30,7 @@ export default function App() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#080c16] text-slate-100 flex flex-col font-sans selection:bg-rose-500/25 selection:text-rose-200">
+    <div className="min-h-screen bg-white text-slate-900 flex flex-col font-sans selection:bg-[#0e534f]/20 selection:text-[#094340]">
       {/* Navigation Bar */}
       <Navbar onOpenAdmin={() => setIsAdminOpen(true)} />
 

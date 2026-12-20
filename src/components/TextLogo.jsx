@@ -19,7 +19,7 @@ export default function TextLogo({ size = 'default', showSubtitle = true, classN
         
         {/* Top: Robiul */}
         <span 
-          className={`font-black tracking-tight text-white group-hover:text-rose-100 transition-colors ${
+          className={`font-black tracking-tight text-slate-900 group-hover:text-[#094340] transition-colors ${
             isLarge 
               ? 'text-3xl tracking-tight' 
               : isCompact 
@@ -31,9 +31,9 @@ export default function TextLogo({ size = 'default', showSubtitle = true, classN
           Robiul
         </span>
 
-        {/* Horizontal Divider Line matching the web's sunset theme */}
+        {/* Horizontal Divider Line matching the primary deep teal gradient */}
         <div 
-          className={`w-full rounded-full bg-gradient-to-r from-rose-500 via-pink-500 to-amber-400 group-hover:shadow-[0_0_10px_rgba(244,63,94,0.7)] transition-all duration-300 ${
+          className={`w-full rounded-full bg-gradient-to-r from-[#094340] via-[#0e534f] to-[#115c58] group-hover:shadow-[0_0_10px_rgba(14,83,79,0.45)] transition-all duration-300 ${
             isLarge 
               ? 'h-[3px] my-1' 
               : isCompact 
@@ -45,7 +45,7 @@ export default function TextLogo({ size = 'default', showSubtitle = true, classN
         {/* Bottom: Suny <//> */}
         <div className="flex items-center gap-1.5 leading-none">
           <span 
-            className={`font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-rose-400 via-pink-400 to-amber-400 transition-all duration-300 ${
+            className={`font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-[#094340] via-[#0e534f] to-[#14706b] transition-all duration-300 ${
               isLarge 
                 ? 'text-2xl' 
                 : isCompact 
@@ -58,7 +58,7 @@ export default function TextLogo({ size = 'default', showSubtitle = true, classN
           </span>
 
           <span 
-            className={`font-mono font-black text-rose-400 group-hover:text-amber-300 transition-colors duration-200 tracking-tighter ${
+            className={`font-mono font-black text-[#0e534f] group-hover:text-[#094340] transition-colors duration-200 tracking-tighter ${
               isLarge 
                 ? 'text-xl' 
                 : isCompact 
@@ -74,14 +74,14 @@ export default function TextLogo({ size = 'default', showSubtitle = true, classN
 
       {/* Side Badge & Role (Optional subtitle in desktop view) */}
       {showSubtitle && (
-        <div className="hidden sm:flex flex-col border-l border-slate-800/80 pl-3 text-left">
+        <div className="hidden sm:flex flex-col border-l border-[#094340]/15 pl-3 text-left">
           <div className="flex items-center gap-1.5">
-            <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-rose-950/80 border border-rose-500/30 text-rose-300">
+            <span className="text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-[#0e534f]/10 border border-[#0e534f]/25 text-[#094340]">
               makTech
             </span>
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" title="Available for projects"></span>
+            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" title="Available for projects"></span>
           </div>
-          <span className="text-[11px] text-slate-400 font-bn mt-0.5">
+          <span className="text-[11px] text-slate-500 font-bn mt-0.5">
             Software Engineer
           </span>
         </div>

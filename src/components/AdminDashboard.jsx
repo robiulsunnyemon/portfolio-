@@ -291,12 +291,12 @@ export default function AdminDashboard({ isOpen, onClose, onPostPublished }) {
       <div className="fixed inset-0" onClick={onClose}></div>
 
       {/* Main Container */}
-      <div className="relative w-full max-w-7xl h-[94vh] bg-[#090f1d] border border-slate-700/80 rounded-2xl shadow-2xl overflow-hidden z-10 flex flex-col text-left">
+      <div className="relative w-full max-w-7xl h-[94vh] bg-[#062d2b] border border-teal-300/20 rounded-2xl shadow-2xl overflow-hidden z-10 flex flex-col text-left">
         
         {/* Top Navbar */}
-        <div className="px-5 py-3.5 bg-[#060a14] border-b border-slate-800 flex items-center justify-between shrink-0">
+        <div className="px-5 py-3.5 teal-grid-surface border-b border-white/15 flex items-center justify-between shrink-0">
           <div className="flex items-center gap-3">
-            <div className="w-9 h-9 rounded-xl bg-gradient-to-tr from-rose-500 via-pink-500 to-amber-500 flex items-center justify-center text-white shadow-md shadow-rose-950/40">
+            <div className="w-9 h-9 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center text-white shadow-md">
               <FolderGit2 className="w-5 h-5" />
             </div>
             <div>
@@ -304,7 +304,7 @@ export default function AdminDashboard({ isOpen, onClose, onPostPublished }) {
                 <span className="font-bold text-white text-sm sm:text-base tracking-tight">
                   Git-as-a-CMS Dashboard
                 </span>
-                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-rose-950 text-rose-300 border border-rose-500/30">
+                <span className="text-[10px] font-mono px-2 py-0.5 rounded-full bg-white/15 text-teal-100 border border-white/25">
                   GitHub API
                 </span>
               </div>
@@ -500,7 +500,7 @@ export default function AdminDashboard({ isOpen, onClose, onPostPublished }) {
             </div>
 
             {/* Markdown Toolbar */}
-            <div className="px-4 py-2 bg-[#0a1020] border-b border-slate-800 flex flex-wrap items-center justify-between gap-2 shrink-0">
+            <div className="px-4 py-2 bg-[#042321] border-b border-teal-300/15 flex flex-wrap items-center justify-between gap-2 shrink-0">
               <div className="flex items-center gap-1">
                 <button
                   type="button"
@@ -577,39 +577,39 @@ export default function AdminDashboard({ isOpen, onClose, onPostPublished }) {
             </div>
 
             {/* Split Screen Editor & Live Preview */}
-            <div className="flex-1 grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-slate-800 overflow-hidden">
+            <div className="flex-1 grid grid-cols-1 md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-teal-300/15 overflow-hidden">
               {/* Left Pane: Raw Markdown Editor */}
-              <div className="flex flex-col h-full bg-[#080d19]">
+              <div className="flex flex-col h-full bg-[#042220]">
                 <textarea
                   id="markdown-textarea"
                   value={postForm.markdown}
                   onChange={(e) => setPostForm({ ...postForm, markdown: e.target.value })}
                   placeholder="Type your markdown here..."
-                  className="w-full flex-1 p-5 bg-transparent text-slate-200 font-mono text-xs sm:text-sm leading-relaxed outline-hidden resize-none selection:bg-cyan-500/30"
+                  className="w-full flex-1 p-5 bg-transparent text-teal-50 font-mono text-xs sm:text-sm leading-relaxed outline-hidden resize-none selection:bg-teal-400/30"
                 />
               </div>
 
               {/* Right Pane: Formatted HTML Preview */}
-              <div className="flex flex-col h-full bg-[#0c1222] overflow-y-auto p-5 sm:p-7">
-                <div className="text-[11px] font-mono text-cyan-400 uppercase tracking-wider mb-4 pb-2 border-b border-slate-800 flex items-center gap-1.5">
+              <div className="flex flex-col h-full bg-[#062d2b] overflow-y-auto p-5 sm:p-7">
+                <div className="text-[11px] font-mono text-teal-300 uppercase tracking-wider mb-4 pb-2 border-b border-teal-300/15 flex items-center gap-1.5">
                   <Eye className="w-3.5 h-3.5" /> Live Rendered Preview
                 </div>
 
                 <div 
-                  className="prose prose-invert max-w-none text-slate-300 text-sm leading-relaxed space-y-3 font-bn
+                  className="prose prose-invert max-w-none text-teal-50/90 text-sm leading-relaxed space-y-3 font-bn
                     prose-headings:text-white prose-headings:font-bold
                     prose-h1:text-xl prose-h2:text-lg prose-h3:text-base
-                    prose-a:text-cyan-400
-                    prose-code:text-cyan-300 prose-code:bg-slate-900 prose-code:px-1 prose-code:rounded prose-code:font-mono prose-code:text-xs
-                    prose-pre:bg-slate-950 prose-pre:border prose-pre:border-slate-800 prose-pre:p-3 prose-pre:rounded-xl
-                    prose-blockquote:border-l-4 prose-blockquote:border-cyan-500 prose-blockquote:pl-3 prose-blockquote:italic"
+                    prose-a:text-teal-300
+                    prose-code:text-teal-200 prose-code:bg-[#04211f] prose-code:px-1 prose-code:rounded prose-code:font-mono prose-code:text-xs
+                    prose-pre:bg-[#041d1b] prose-pre:border prose-pre:border-teal-300/15 prose-pre:p-3 prose-pre:rounded-xl
+                    prose-blockquote:border-l-4 prose-blockquote:border-teal-400 prose-blockquote:pl-3 prose-blockquote:italic"
                   dangerouslySetInnerHTML={{ __html: marked.parse(postForm.markdown || '') }}
                 />
               </div>
             </div>
 
             {/* Editor Action Footer */}
-            <div className="p-3 px-5 bg-[#060a14] border-t border-slate-800 flex items-center justify-between shrink-0">
+            <div className="p-3 px-5 bg-[#04211f] border-t border-teal-300/15 flex items-center justify-between shrink-0">
               <button
                 type="button"
                 onClick={handleSaveDraft}
