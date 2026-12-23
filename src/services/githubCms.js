@@ -2,6 +2,43 @@
 const SETTINGS_KEY = 'portfolio_github_cms_settings';
 const LOCAL_POSTS_KEY = 'portfolio_local_blog_posts';
 
+// Bundle all local Markdown posts in content/blogs/ for public visitors at build time
+const bundledBlogFiles = import.meta.glob('../../content/blogs/*.md', {
+  query: '?raw',
+  import: 'default',
+  eager: true,
+});
+
+export function getBundledPosts() {
+  const posts = Object.entries(bundledBlogFiles).map(([filePath, rawContent]) => {
+    const slug = filePath.split('/').pop().replace(/\.md$/, '');
+    const { metadata, content } = parseFrontmatter(rawContent);
+    const cleanSnippet = content
+      .replace(/<details>[\s\S]*?<\/details>/g, '')
+      .replace(/[#*`_>|[\]]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+
+    return {
+      id: slug,
+      slug,
+      title: metadata.title || slug,
+      subtitle: metadata.subtitle || '',
+      date: metadata.date || 'Recent',
+      readTime: metadata.readTime || calculateReadTime(content),
+      category: metadata.category || 'flutter',
+      image: metadata.image || 'https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?auto=format&fit=crop&w=800&q=80',
+      tags: Array.isArray(metadata.tags) ? metadata.tags : ['Tech'],
+      markdown: content,
+      snippet: cleanSnippet.slice(0, 180) + (cleanSnippet.length > 180 ? '...' : ''),
+      platform: 'Self-Hosted (Git-CMS)',
+      isBundled: true,
+    };
+  });
+
+  return posts.sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+}
+
 export function getCmsSettings() {
   try {
     const saved = localStorage.getItem(SETTINGS_KEY);

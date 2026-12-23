@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { blogs as initialBlogs, personalInfo } from '../data/portfolioData';
-import { getCmsSettings, fetchRemotePosts, getLocalDrafts } from '../services/githubCms';
+import { getCmsSettings, fetchRemotePosts, getLocalDrafts, getBundledPosts } from '../services/githubCms';
 import { 
   BookOpen, 
   ExternalLink, 
@@ -17,21 +17,31 @@ import { HashnodeIcon, GithubIcon } from './Icons';
 
 export default function Blogs({ onOpenAdmin, onOpenReader }) {
   const [activeFilter, setActiveFilter] = useState('all');
-  const [allBlogs, setAllBlogs] = useState(initialBlogs);
+  const [allBlogs, setAllBlogs] = useState(() => {
+    const bundled = getBundledPosts();
+    const seen = new Set();
+    return [...bundled, ...initialBlogs].filter((b) => {
+      const key = b.id || b.slug;
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  });
   const [likesState, setLikesState] = useState({});
 
-  // Sync dynamic blogs from GitHub or localStorage
+  // Sync dynamic blogs from GitHub, bundled markdown files, or localStorage
   const refreshBlogs = async () => {
     try {
       const localDrafts = getLocalDrafts();
+      const bundledPosts = getBundledPosts();
       const settings = getCmsSettings();
       let remotePosts = [];
       if (settings.token) {
         remotePosts = await fetchRemotePosts(settings);
       }
 
-      // Combine: remote first, then local drafts, then baseline Hashnode blogs
-      const combined = [...remotePosts, ...localDrafts, ...initialBlogs];
+      // Combine: remote first, then local drafts, then bundled markdown files, then baseline Hashnode blogs
+      const combined = [...remotePosts, ...localDrafts, ...bundledPosts, ...initialBlogs];
       // Deduplicate by id or slug
       const seen = new Set();
       const unique = combined.filter((b) => {
