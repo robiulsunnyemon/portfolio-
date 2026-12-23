@@ -3,6 +3,7 @@ import { marked } from 'marked';
 import { personalInfo } from '../data/portfolioData';
 import awsDomain1Questions from '../data/awsDomain1Questions.json';
 import AwsExamSimulator from './AwsExamSimulator';
+import TextLogo from './TextLogo';
 import {
   ArrowLeft,
   ArrowRight,
@@ -149,32 +150,41 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
   };
 
   return (
-    <div className="min-h-screen bg-[#fbfdfc] pt-20 pb-20">
+    <div className="min-h-screen bg-[#fbfdfc] pb-20">
       {/* Top Reading Progress Bar */}
-      <div className="fixed top-0 left-0 right-0 h-1 z-[60] bg-transparent pointer-events-none">
+      <div className="fixed top-0 left-0 right-0 h-[3px] z-[60] bg-transparent pointer-events-none">
         <div
           className="h-full primary-gradient-bg transition-all duration-100"
           style={{ width: `${scrollProgress}%` }}
         />
       </div>
 
-      {/* Sub-header Navigation & Share Bar */}
-      <div className="border-b border-[#094340]/10 bg-white/85 backdrop-blur-md sticky top-[64px] z-30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-12 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 min-w-0">
+      {/* Unified Single Sticky Editorial Header (No overlapping double navbar) */}
+      <header className="sticky top-0 z-50 border-b border-[#094340]/10 bg-white/90 backdrop-blur-md shadow-xs">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+          <div className="flex items-center gap-3 min-w-0">
+            <a
+              href="/"
+              onClick={(e) => {
+                e.preventDefault();
+                onBack();
+              }}
+              className="shrink-0 scale-90 origin-left hidden sm:block"
+              title="Back to Portfolio"
+            >
+              <TextLogo />
+            </a>
+            <span className="h-5 w-px bg-[#094340]/15 hidden sm:block shrink-0" />
             <button
               onClick={onBack}
-              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#094340] hover:text-[#0e534f] px-2.5 py-1.5 rounded-lg hover:bg-[#f4f9f8] transition-colors shrink-0"
+              className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold text-[#094340] hover:text-[#0e534f] px-3 py-1.5 rounded-xl bg-[#f4f9f8] hover:bg-[#e8f3f1] border border-[#094340]/12 transition-colors shrink-0"
             >
-              <ArrowLeft className="w-4 h-4" />
+              <ArrowLeft className="w-3.5 h-3.5" />
               <span>All Blogs</span>
             </button>
-            <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0 hidden sm:block" />
-            <span className="text-xs font-mono uppercase px-2 py-0.5 rounded bg-[#0e534f]/10 text-[#094340] font-semibold shrink-0 hidden sm:inline-block">
+            <ChevronRight className="w-3.5 h-3.5 text-slate-400 shrink-0 hidden md:block" />
+            <span className="text-[11px] font-mono uppercase px-2 py-0.5 rounded-md bg-[#0e534f]/10 text-[#094340] font-semibold shrink-0 hidden md:inline-block">
               {blog.category || 'TECH'}
-            </span>
-            <span className="text-xs text-slate-500 truncate hidden md:block">
-              {blog.title}
             </span>
           </div>
 
@@ -182,7 +192,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
             {hasAwsExam && (
               <button
                 onClick={() => scrollToHeading('aws-practice-exam')}
-                className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors"
+                className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors"
               >
                 <Award className="w-3.5 h-3.5 text-amber-600" />
                 <span className="hidden sm:inline">100-Q Practice Exam</span>
@@ -191,7 +201,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
             )}
             <button
               onClick={handleCopyLink}
-              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-[#f4f9f8] hover:bg-[#e8f3f1] text-[#094340] border border-[#094340]/15 transition-colors"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-xl bg-[#f4f9f8] hover:bg-[#e8f3f1] text-[#094340] border border-[#094340]/15 transition-colors"
               title="Copy article link"
             >
               {copiedLink ? (
@@ -208,7 +218,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
             </button>
             <button
               onClick={handleShare}
-              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg btn-sunset text-white transition-all"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold px-3.5 py-1.5 rounded-xl btn-sunset text-white transition-all"
               title="Share article"
             >
               <Share2 className="w-3.5 h-3.5" />
@@ -216,36 +226,38 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
             </button>
           </div>
         </div>
-      </div>
+      </header>
 
-      {/* Article Hero Header */}
-      <header className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8 text-left">
-        <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-600 mb-4">
-          <span className="px-2.5 py-0.5 rounded-full primary-gradient-bg text-white font-mono text-[11px] font-semibold">
-            {blog.platform || 'Git-CMS'}
-          </span>
-          <span className="flex items-center gap-1.5 font-medium">
-            <Calendar className="w-3.5 h-3.5 text-[#0e534f]" />
-            {blog.date}
-          </span>
-          <span>•</span>
-          <span className="flex items-center gap-1.5 font-medium">
-            <Clock className="w-3.5 h-3.5 text-[#0e534f]" />
-            {blog.readTime}
-          </span>
+      {/* Article Hero Header (Aligned to max-w-7xl editorial grid) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-8 text-left">
+        <div className="max-w-4xl">
+          <div className="flex flex-wrap items-center gap-3 text-xs sm:text-sm text-slate-600 mb-4">
+            <span className="px-2.5 py-0.5 rounded-full primary-gradient-bg text-white font-mono text-[11px] font-semibold">
+              {blog.platform || 'Git-CMS'}
+            </span>
+            <span className="flex items-center gap-1.5 font-medium">
+              <Calendar className="w-3.5 h-3.5 text-[#0e534f]" />
+              {blog.date}
+            </span>
+            <span>•</span>
+            <span className="flex items-center gap-1.5 font-medium">
+              <Clock className="w-3.5 h-3.5 text-[#0e534f]" />
+              {blog.readTime}
+            </span>
+          </div>
+
+          <h1 className="text-3xl sm:text-4xl lg:text-[2.75rem] font-extrabold text-slate-900 tracking-tight leading-[1.2] mb-4 font-bn">
+            {blog.title}
+          </h1>
+
+          {blog.subtitle && (
+            <p className="text-lg sm:text-xl text-[#0e534f] font-bn font-medium leading-relaxed mb-6">
+              {blog.subtitle}
+            </p>
+          )}
         </div>
 
-        <h1 className="text-3xl sm:text-4xl lg:text-[2.65rem] font-extrabold text-slate-900 tracking-tight leading-[1.2] mb-4 font-bn">
-          {blog.title}
-        </h1>
-
-        {blog.subtitle && (
-          <p className="text-lg sm:text-xl text-[#0e534f] font-bn font-medium leading-relaxed mb-5">
-            {blog.subtitle}
-          </p>
-        )}
-
-        <div className="flex flex-wrap items-center justify-between gap-4 pt-3 pb-6 border-b border-[#094340]/12">
+        <div className="flex flex-wrap items-center justify-between gap-4 py-4 border-y border-[#094340]/12">
           {/* Author mini strip */}
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-full primary-gradient-bg text-white font-bold flex items-center justify-center text-sm shadow-sm">
@@ -272,7 +284,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
 
         {/* Cover Image */}
         {blog.image && (
-          <div className="mt-7 w-full h-56 sm:h-80 lg:h-[400px] rounded-2xl overflow-hidden shadow-lg border border-[#094340]/12 bg-[#f4f9f8]">
+          <div className="mt-7 w-full h-56 sm:h-80 lg:h-[420px] rounded-2xl overflow-hidden shadow-lg border border-[#094340]/12 bg-[#f4f9f8]">
             <img
               src={blog.image}
               alt={blog.title}
@@ -280,7 +292,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
             />
           </div>
         )}
-      </header>
+      </section>
 
       {/* Main Content + Sticky Sidebar */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4">
@@ -353,7 +365,7 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
           </article>
 
           {/* Sticky Right Sidebar: Table of Contents + Author Box */}
-          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-32 text-left">
+          <aside className="lg:col-span-4 space-y-6 lg:sticky lg:top-24 text-left">
             {tocItems.length > 0 && (
               <div className="bg-white rounded-2xl border border-[#094340]/12 shadow-sm p-5">
                 <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#094340] pb-3 mb-3 border-b border-[#094340]/10">

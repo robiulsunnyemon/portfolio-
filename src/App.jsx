@@ -132,11 +132,12 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-white text-slate-900 flex flex-col font-sans selection:bg-[#0e534f]/20 selection:text-[#094340]">
-      {/* Navigation Bar */}
-      <Navbar
-        onOpenAdmin={() => setIsAdminOpen(true)}
-        onNavigateHome={activeSlug ? navigateHome : undefined}
-      />
+      {/* Navigation Bar (hidden on dedicated blog reader page to avoid double-header clutter) */}
+      {!selectedBlogToRead && (
+        <Navbar
+          onOpenAdmin={() => setIsAdminOpen(true)}
+        />
+      )}
 
       {/* Main Content: Either Full-Page Blog Reader or Portfolio Home */}
       <main className="flex-1">
