@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 
-export default function Navbar({ onOpenAdmin }) {
+export default function Navbar({ onOpenAdmin, onNavigateHome }) {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -47,7 +47,16 @@ export default function Navbar({ onOpenAdmin }) {
         <div className="flex items-center justify-between">
           
           {/* Logo / Brand */}
-          <a href="#" className="flex items-center">
+          <a
+            href="/#"
+            onClick={(e) => {
+              if (onNavigateHome) {
+                e.preventDefault();
+                onNavigateHome('');
+              }
+            }}
+            className="flex items-center"
+          >
             <TextLogo />
           </a>
 
@@ -56,7 +65,13 @@ export default function Navbar({ onOpenAdmin }) {
             {navLinks.map((link) => (
               <a
                 key={link.label}
-                href={link.href}
+                href={`/${link.href}`}
+                onClick={(e) => {
+                  if (onNavigateHome) {
+                    e.preventDefault();
+                    onNavigateHome(link.href);
+                  }
+                }}
                 className="relative px-3 py-1.5 text-sm font-medium text-slate-700 hover:text-[#094340] transition-colors rounded-full hover:bg-[#0e534f]/10 flex items-center gap-1.5"
               >
                 {link.label}
