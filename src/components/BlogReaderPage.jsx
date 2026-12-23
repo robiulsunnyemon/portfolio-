@@ -1,6 +1,8 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { marked } from 'marked';
 import { personalInfo } from '../data/portfolioData';
+import awsDomain1Questions from '../data/awsDomain1Questions.json';
+import AwsExamSimulator from './AwsExamSimulator';
 import {
   ArrowLeft,
   ArrowRight,
@@ -13,6 +15,7 @@ import {
   BookOpen,
   ChevronRight,
   ExternalLink,
+  Award,
 } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './Icons';
 
@@ -103,6 +106,8 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
 
   if (!blog) return null;
 
+  const hasAwsExam = (blog.slug || blog.id) === 'aws-clf-c02-domain-1-cloud-concepts';
+
   const currentIndex = allSelfHostedBlogs.findIndex((b) => (b.slug || b.id) === (blog.slug || blog.id));
   const prevBlog = currentIndex > 0 ? allSelfHostedBlogs[currentIndex - 1] : null;
   const nextBlog =
@@ -174,6 +179,16 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
+            {hasAwsExam && (
+              <button
+                onClick={() => scrollToHeading('aws-practice-exam')}
+                className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-200 transition-colors"
+              >
+                <Award className="w-3.5 h-3.5 text-amber-600" />
+                <span className="hidden sm:inline">100-Q Practice Exam</span>
+                <span className="sm:hidden">Exam</span>
+              </button>
+            )}
             <button
               onClick={handleCopyLink}
               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1.5 rounded-lg bg-[#f4f9f8] hover:bg-[#e8f3f1] text-[#094340] border border-[#094340]/15 transition-colors"
@@ -296,6 +311,9 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
               </div>
             )}
 
+            {/* Embedded Interactive AWS Exam Simulator */}
+            {hasAwsExam && <AwsExamSimulator questions={awsDomain1Questions} />}
+
             {/* Next / Previous Navigation */}
             {(prevBlog || nextBlog) && (
               <div className="mt-14 pt-8 border-t border-[#094340]/12 grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -361,6 +379,15 @@ export default function BlogReaderPage({ blog, allSelfHostedBlogs = [], onBack, 
                       </button>
                     );
                   })}
+                  {hasAwsExam && (
+                    <button
+                      onClick={() => scrollToHeading('aws-practice-exam')}
+                      className="w-full text-left text-xs sm:text-[13px] py-2 px-2.5 mt-2 rounded-lg bg-[#0e534f]/10 hover:bg-[#0e534f]/15 text-[#094340] font-bold flex items-center gap-1.5 border border-[#0e534f]/20 transition-colors"
+                    >
+                      <Award className="w-3.5 h-3.5 text-[#0e534f] shrink-0" />
+                      <span>100-Question AWS Practice Exam</span>
+                    </button>
+                  )}
                 </nav>
               </div>
             )}

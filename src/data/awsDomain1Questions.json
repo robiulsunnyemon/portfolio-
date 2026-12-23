@@ -1,0 +1,2958 @@
+[
+  {
+    "id": 1,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which design principle of the Well-Architected Framework encourages organizations to analyze cloud telemetry data, CloudWatch metrics, and architectural performance logs to guide design decisions rather than relying on intuition?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Drive architectures using data"
+      },
+      {
+        "key": "B",
+        "text": "Improve through game days"
+      },
+      {
+        "key": "C",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "D",
+        "text": "Test systems at production scale"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ডাটা ও মেট্রিক্সের (CloudWatch metrics, logs) ওপর ভিত্তি করে আর্কিটেকচারাল সিদ্ধান্ত নেওয়াকে Well-Architected Framework-এ **Drive architectures using data** নীতি বলা হয়।"
+  },
+  {
+    "id": 2,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A healthcare company wants to architect a web portal with high reliability. Which TWO architectural decisions directly support the **Reliability** pillar? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Deploying compute instances across multiple Availability Zones with an Application Load Balancer"
+      },
+      {
+        "key": "B",
+        "text": "Implementing automated health checks with auto-recovery for unhealthy virtual machines"
+      },
+      {
+        "key": "C",
+        "text": "Enforcing multi-factor authentication (MFA) on all employee user logins"
+      },
+      {
+        "key": "D",
+        "text": "Selecting ARM-based AWS Graviton processors to reduce power consumption"
+      },
+      {
+        "key": "E",
+        "text": "Establishing a tagging strategy for cost allocation tracking"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "একাধিক Availability Zone-এ (Multi-AZ) ডিপ্লয় করা এবং হেলথ চেকের মাধ্যমে আনহেলদি ইনস্ট্যান্স অটো-রিকভার করা সরাসরি **Reliability** পিলারের অংশ। (MFA হলো Security, Graviton হলো Sustainability, আর Tagging হলো Cost Optimization)।"
+  },
+  {
+    "id": 3,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An IT team establishes Amazon CloudWatch monitoring dashboards, creates incident response runbooks, monitors application service level agreements (SLAs), and manages day-to-day system health. Which AWS CAF perspective is demonstrated?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operations"
+      },
+      {
+        "key": "B",
+        "text": "Platform"
+      },
+      {
+        "key": "C",
+        "text": "People"
+      },
+      {
+        "key": "D",
+        "text": "Business"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "দৈনন্দিন সিস্টেম মনিটরিং (CloudWatch), রানবুক ও SLA বজায় রাখা AWS CAF-এর **Operations** পারসপেক্টিভের কাজ।"
+  },
+  {
+    "id": 4,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "When engineers no longer spend time on hardware maintenance, physical server racking, and data center facilities, they can focus directly on building revenue-generating products. Which AWS cloud value framework benefit does this represent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Staff productivity"
+      },
+      {
+        "key": "B",
+        "text": "Operational resilience"
+      },
+      {
+        "key": "C",
+        "text": "Economies of scale"
+      },
+      {
+        "key": "D",
+        "text": "Global reach"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সার্ভার রক্ষণাবেক্ষণের একঘেয়ে কাজ ছেড়ে ইঞ্জিনিয়াররা যখন ব্যবসার মূল প্রোডাক্টে মনোযোগ দিতে পারেন, তখন সেটিকে **Staff productivity** বলে।"
+  },
+  {
+    "id": 5,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What are the three canonical phases of the AWS Cloud Migration journey?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Assess, Mobilize, Migrate and Modernize"
+      },
+      {
+        "key": "B",
+        "text": "Plan, Code, Test"
+      },
+      {
+        "key": "C",
+        "text": "Rehost, Replatform, Refactor"
+      },
+      {
+        "key": "D",
+        "text": "Discover, Deploy, Terminate"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS ক্লাউড মাইগ্রেশনের অফিশিয়াল ৩টি ধাপ হলো: **Assess, Mobilize, Migrate and Modernize**।"
+  },
+  {
+    "id": 6,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company migrates its core financial accounting web application to AWS. They export their on-premises virtual machines and import them directly onto Amazon EC2 instances without changing the operating system, database, or application code. Which migration strategy is this?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rehost"
+      },
+      {
+        "key": "B",
+        "text": "Replatform"
+      },
+      {
+        "key": "C",
+        "text": "Refactor"
+      },
+      {
+        "key": "D",
+        "text": "Repurchase"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "কোড, OS বা ডাটাবেজে কোনো পরিবর্তন না করে সরাসরি VM-গুলোকে EC2-তে নেওয়ার কৌশলকে **Rehost** (Lift and Shift) বলে।"
+  },
+  {
+    "id": 7,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An enterprise is migrating its data center to AWS. Previously, procurement required financial approval, supplier negotiations, and physical delivery taking up to 3 months before engineers could start testing a database. On AWS, engineers spin up instances in 5 minutes. Which cloud benefit is this?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Economies of scale"
+      },
+      {
+        "key": "B",
+        "text": "Increase speed and agility"
+      },
+      {
+        "key": "C",
+        "text": "Elasticity"
+      },
+      {
+        "key": "D",
+        "text": "Dedicated tenancy"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "আগে সার্ভার পেতে ৩ মাস লাগত, এখন ৫ মিনিটেই চালু করা যায়—এটি সময় ও তৎপরতা বাড়ায়, যা **Increase speed and agility**-এর উদাহরণ।"
+  },
+  {
+    "id": 8,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What key characteristic of **AWS Database Migration Service (AWS DMS)** ensures that business operations are not disrupted during a database migration?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The source database remains fully functional and accessible online throughout the migration process, with continuous replication keeping the target in sync."
+      },
+      {
+        "key": "B",
+        "text": "AWS DMS automatically shuts down all network connections to prevent data corruption."
+      },
+      {
+        "key": "C",
+        "text": "AWS DMS converts relational data into unformatted flat text files."
+      },
+      {
+        "key": "D",
+        "text": "AWS DMS requires all end-users to log out for 48 hours prior to cutover."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS DMS-এ মাইগ্রেশন চলাকালীন সোর্স ডাটাবেজ **অনলাইনে সচল থাকে** এবং কন্টিনিউয়াস রেপ্লিকেশনের মাধ্যমে ডেটা সিঙ্ক হয়, ফলে ডাউনটাইম প্রায় থাকে না।"
+  },
+  {
+    "id": 9,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Why is purchasing a 3-year Reserved Instance for an oversized, idle development server considered poor architectural practice?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reserved Instances cannot be applied to EC2 virtual machines."
+      },
+      {
+        "key": "B",
+        "text": "It locks the organization into paying for wasted, oversized capacity at a discounted rate instead of eliminating the waste first."
+      },
+      {
+        "key": "C",
+        "text": "Reserved Instances increase hourly compute rates for development environments."
+      },
+      {
+        "key": "D",
+        "text": "Reserved Instances automatically terminate servers when CPU drops below 10%."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "অপচয় ও ভুল সাইজের সার্ভারের জন্য আগেভাগে ৩ বছরের Reserved Instance কেনা মানে ডিসকাউন্ট দিয়ে অপচয় কিনে রাখা! আগে Right-size করে অপচয় কমাতে হবে, তারপর কিনতে হবে।"
+  },
+  {
+    "id": 10,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which AWS CAF phase focuses on creating executive consensus, demonstrating how cloud capabilities will accelerate strategic business outcomes, and prioritizing transformation opportunities?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Envision"
+      },
+      {
+        "key": "B",
+        "text": "Align"
+      },
+      {
+        "key": "C",
+        "text": "Launch"
+      },
+      {
+        "key": "D",
+        "text": "Scale"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ক্লাউড যাত্রার শুরুতেই সুযোগগুলো চিহ্নিত করা ও এক্সিকিউটিভ লক্ষ্য নির্ধারণ করা **Envision** ফেজের কাজ।"
+  },
+  {
+    "id": 11,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the fundamental distinction between **Rehost** and **Replatform**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rehost changes no code or components (lift and shift); Replatform swaps a supporting component for a managed cloud service (e.g., self-hosted DB to Amazon RDS) without modifying core application code."
+      },
+      {
+        "key": "B",
+        "text": "Rehost rewrites the code; Replatform replaces the code with SaaS."
+      },
+      {
+        "key": "C",
+        "text": "Rehost applies only to Linux; Replatform applies only to Windows."
+      },
+      {
+        "key": "D",
+        "text": "Rehost moves physical hardware; Replatform buys new servers."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Rehost** মানে কোনো পরিবর্তন ছাড়া স্থানান্তর, আর **Replatform** মানে মূল কোড না বদলে কেবল কোনো একটি উপাদানকে ম্যানেজড AWS সার্ভিসে (যেমন Amazon RDS) নেওয়া।"
+  },
+  {
+    "id": 12,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company has purchased Microsoft Windows Server per-core licenses for their physical on-premises servers. Their vendor license agreement requires visibility of the underlying physical sockets and cores. Which Amazon EC2 tenancy model should they select?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dedicated Instances"
+      },
+      {
+        "key": "B",
+        "text": "Dedicated Hosts"
+      },
+      {
+        "key": "C",
+        "text": "Shared Tenancy Instances"
+      },
+      {
+        "key": "D",
+        "text": "Spot Instances"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ফিজিক্যাল সকেট বা কোর-ভিত্তিক (per-core) পুরোনো লাইসেন্স BYOL মডেলে ব্যবহার করতে চাইলে ফিজিক্যাল সার্ভারের ভিজিবিলিটির জন্য **Dedicated Hosts** প্রয়োজন হয়।"
+  },
+  {
+    "id": 13,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A factory operates an on-premises industrial automation control system connected to robotic arms. Because the robots require sub-millisecond local network response times and local regulatory certification, the company decides to leave this system running in the factory for now. Which migration strategy does this represent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retain"
+      },
+      {
+        "key": "B",
+        "text": "Retire"
+      },
+      {
+        "key": "C",
+        "text": "Rehost"
+      },
+      {
+        "key": "D",
+        "text": "Replatform"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অতি কম লেটেন্সি বা আইনি বাধ্যবাধকতার কারণে কোনো সিস্টেমকে সচেতনভাবে আপাতত অন-প্রিমিসেসেই রেখে দেওয়াকে **Retain** বলে।"
+  },
+  {
+    "id": 14,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An enterprise running hundreds of virtual machines on VMware vSphere migrates them to AWS without modifying the hypervisor, operational runbooks, or IP configurations by deploying **VMware Cloud on AWS**. Which migration strategy does this describe?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Relocate"
+      },
+      {
+        "key": "B",
+        "text": "Rehost"
+      },
+      {
+        "key": "C",
+        "text": "Refactor"
+      },
+      {
+        "key": "D",
+        "text": "Repurchase"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "হাইপারভাইজার বা অপারেশনাল পদ্ধতি না বদলে সরাসরি **VMware Cloud on AWS**-এ পাইকারিভাবে স্থানান্তরকে **Relocate** বলে।"
+  },
+  {
+    "id": 15,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which AWS migration service uses continuous, block-level data replication from an agent installed on on-premises source machines to stage servers in AWS, allowing non-disruptive testing before initiating a quick final cutover?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Application Migration Service (AWS MGN)"
+      },
+      {
+        "key": "B",
+        "text": "AWS Schema Conversion Tool (AWS SCT)"
+      },
+      {
+        "key": "C",
+        "text": "AWS Application Discovery Service"
+      },
+      {
+        "key": "D",
+        "text": "AWS Snowcone"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "এজেন্ট-ভিত্তিক ব্লক-লেভেল রেপ্লিকেশন করে সার্ভার Lift-and-Shift করার জন্য অফিশিয়াল টুল হলো **AWS Application Migration Service (AWS MGN)**।"
+  },
+  {
+    "id": 16,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A cloud security engineer is reviewing account configurations against the **Security** pillar. Which TWO actions align directly with this pillar? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Storing secrets and database credentials in AWS Secrets Manager with automated rotation"
+      },
+      {
+        "key": "B",
+        "text": "Applying least-privilege permissions through AWS IAM policies"
+      },
+      {
+        "key": "C",
+        "text": "Configuring Amazon EC2 Auto Scaling to add instances during traffic surges"
+      },
+      {
+        "key": "D",
+        "text": "Moving seldom-used data to cold storage to reduce electricity consumption"
+      },
+      {
+        "key": "E",
+        "text": "Creating automated daily snapshot schedules to test disaster recovery rollbacks"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "AWS Secrets Manager-এ ক্রেডেনশিয়াল রোটেট করা এবং IAM-এ Least-privilege পলিসি দেওয়া সরাসরি **Security** পিলারের অংশ।"
+  },
+  {
+    "id": 17,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company conducts a blameless post-incident review (post-mortem) after a production bug caused an outage. They update their runbooks, document lessons learned, and add automated test cases to prevent recurrence. Which pillar is demonstrated?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "B",
+        "text": "Reliability"
+      },
+      {
+        "key": "C",
+        "text": "Security"
+      },
+      {
+        "key": "D",
+        "text": "Performance Efficiency"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ইনসিডেন্টের পর Blameless post-mortem করা, রানবুক আপডেট করা ও অটোমেটেড টেস্ট যোগ করা মানুষের কাজের প্রক্রিয়া—তাই এটি **Operational Excellence**।"
+  },
+  {
+    "id": 18,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "In an exam question, the stem states: *\"The systems administration staff is struggling to configure AWS services due to a lack of cloud technical fluency and training.\"* Why is **People** the correct perspective rather than **Operations**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The issue is a gap in staff skills and training, which belongs to People regardless of the job title mentioned in the question."
+      },
+      {
+        "key": "B",
+        "text": "Systems administrators are not permitted to use the Operations perspective."
+      },
+      {
+        "key": "C",
+        "text": "Operations only applies to billing matters."
+      },
+      {
+        "key": "D",
+        "text": "The People perspective only covers employee benefits."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "প্রশ্নে কোনো টিমের পদের নাম (`systems administration staff`) থাকলেও মূল সমস্যাটি হলো **দক্ষতা ও ট্রেনিংয়ের অভাব**—যা সবসময় **People** পারসপেক্টিভের অন্তর্ভুক্ত।"
+  },
+  {
+    "id": 19,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A Chief Financial Officer (CFO) is concerned that software engineering teams are launching AWS services without financial oversight, leading to unexpected budget overruns. The CFO wants clear cost-attribution rules and automated budget guardrails. Which AWS CAF perspective addresses this requirement?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Governance"
+      },
+      {
+        "key": "B",
+        "text": "Business"
+      },
+      {
+        "key": "C",
+        "text": "Security"
+      },
+      {
+        "key": "D",
+        "text": "Platform"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "বাজেট নিয়ন্ত্রণ, খরচ বরাদ্দ (Cost attribution) এবং ফিন্যান্সিয়াল গার্ডরেইল তৈরি করা AWS CAF-এর **Governance** পারসপেক্টিভের দায়িত্ব।"
+  },
+  {
+    "id": 20,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "When an exam scenario states: *\"The team wants to complete data processing jobs in half the time without increasing current operational spend,\"* which pillar is being targeted?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost Optimization"
+      },
+      {
+        "key": "B",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "C",
+        "text": "Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Operational Excellence"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "মূল লক্ষ্য হলো কাজটি **অর্ধেক সময়ে শেষ করা** (Performance Efficiency); খরচ না বাড়ানো হলো কেবল একটি শর্ত (Constraint)। মনে রাখবেন: *Goal picks the pillar, not the constraint.*"
+  },
+  {
+    "id": 21,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the core difference between the **Reliability** pillar and the **Performance Efficiency** pillar on the AWS exam?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reliability is about preventing and recovering from failures; Performance Efficiency is about selecting optimal resources and maintaining speed/efficiency as demand changes."
+      },
+      {
+        "key": "B",
+        "text": "Reliability applies only to compute; Performance Efficiency applies only to storage."
+      },
+      {
+        "key": "C",
+        "text": "Reliability is managed by AWS; Performance Efficiency is managed by the customer."
+      },
+      {
+        "key": "D",
+        "text": "Reliability focuses on cost reduction; Performance Efficiency focuses on regulatory compliance."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Reliability** মানে বিপর্যয় প্রতিরোধ ও অটো-রিকভারি; আর **Performance Efficiency** মানে সঠিক রিসোর্স বাছাই করে সর্বোচ্চ গতি ও দক্ষতা বজায় রাখা।"
+  },
+  {
+    "id": 22,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An online bookstore wants to ensure that its application is never impacted by hardware degradation on a single host computer. By migrating to AWS, they rely on virtualized resources where hardware replacement is handled behind the scenes. Which party is responsible for replacing degraded physical hard drives in AWS data centers?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The customer's system administrator"
+      },
+      {
+        "key": "B",
+        "text": "AWS"
+      },
+      {
+        "key": "C",
+        "text": "A third-party hardware vendor hired by the customer"
+      },
+      {
+        "key": "D",
+        "text": "The software application developer"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Shared Responsibility Model অনুযায়ী ফিজিক্যাল ডাটা সেন্টারের নষ্ট হার্ডড্রাইভ বা হার্ডওয়্যার পরিবর্তনের সম্পূর্ণ দায়িত্ব **AWS**-এর।"
+  },
+  {
+    "id": 23,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A development team introduces \"Game Days,\" where they deliberately simulate a catastrophic database outage in a staging environment to observe team communication, evaluate monitoring alerts, and test automated recovery scripts. Which general design principle does this demonstrate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "B",
+        "text": "Improve through game days"
+      },
+      {
+        "key": "C",
+        "text": "Drive architectures using data"
+      },
+      {
+        "key": "D",
+        "text": "Allow for evolutionary architectures"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ইচ্ছাকৃতভাবে সিস্টেমে বিপর্যয় সিমুলেট করে টিম ও অটো-রিকভারি টেস্ট করার নীতিকে **Improve through game days** বলে।"
+  },
+  {
+    "id": 24,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A corporate board asks the executive team to explain how migrating to AWS will enhance \"Operational Efficiency\" under the AWS CAF. Which explanation is most accurate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It allows the organization to deliver the same or greater business output with reduced operational effort, less downtime, and lower infrastructure waste."
+      },
+      {
+        "key": "B",
+        "text": "It eliminates all need for software testing."
+      },
+      {
+        "key": "C",
+        "text": "It guarantees that application code will never contain defects."
+      },
+      {
+        "key": "D",
+        "text": "It eliminates all employee payroll expenses."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS CAF অনুযায়ী **Operational Efficiency** মানে কম অপারেশনাল শ্রম, কম ডাউনটাইম এবং কম অপচয়ে একই বা বেশি ব্যবসায়িক আউটপুট দেওয়া।"
+  },
+  {
+    "id": 25,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A startup successfully deploys a production-grade pilot application on AWS to validate business value and demonstrate tangible results to executive sponsors. Which AWS CAF phase does this illustrate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Launch"
+      },
+      {
+        "key": "B",
+        "text": "Envision"
+      },
+      {
+        "key": "C",
+        "text": "Align"
+      },
+      {
+        "key": "D",
+        "text": "Scale"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "প্রোডাকশনে পাইলট প্রজেক্ট ডেলিভারি দিয়ে ব্যবসায়িক মূল্য প্রমাণ করা **Launch** ফেজের কাজ।"
+  },
+  {
+    "id": 26,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A cloud team requires two services: 1. A service to provide continuous, automated checks for open security groups, idle resources, and service limits across their live account. 2. A service to walk through a formal questionnaire reviewing workload design against the 6 pillars. Which TWO services should they use? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Trusted Advisor"
+      },
+      {
+        "key": "B",
+        "text": "AWS Well-Architected Tool"
+      },
+      {
+        "key": "C",
+        "text": "AWS Compute Optimizer"
+      },
+      {
+        "key": "D",
+        "text": "AWS CloudTrail"
+      },
+      {
+        "key": "E",
+        "text": "AWS Pricing Calculator"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "লাইভ অ্যাকাউন্টে সার্বক্ষণিক অটোমেটেড চেকের জন্য **AWS Trusted Advisor**, আর ৬টি পিলারের ওপর প্রশ্নমালার মাধ্যমে রিভিউ করার জন্য **AWS Well-Architected Tool**।"
+  },
+  {
+    "id": 27,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following sets represents the three **Technical Capabilities** perspectives of the AWS Cloud Adoption Framework?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Platform, Security, and Operations"
+      },
+      {
+        "key": "B",
+        "text": "Business, People, and Governance"
+      },
+      {
+        "key": "C",
+        "text": "Cost, Performance, and Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Assess, Mobilize, and Modernize"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS CAF-এর ৩টি Technical Capabilities পারসপেক্টিভ হলো: **Platform, Security, এবং Operations**।"
+  },
+  {
+    "id": 28,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An e-commerce company configures automated database backups, multi-Availability Zone failover, and self-healing virtual machine fleets so that the system automatically recovers from infrastructure failures. Which pillar does this satisfy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reliability"
+      },
+      {
+        "key": "B",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "C",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "D",
+        "text": "Sustainability"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অটোমেটেড ব্যাকআপ, Multi-AZ ফেইলওভার এবং সেলফ-হিলিং ইনফ্রাস্ট্রাকচার **Reliability** পিলারের মূল ভিত্তি।"
+  },
+  {
+    "id": 29,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What clean distinction separates the **Governance** perspective from the **Operations** perspective in AWS CAF?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Governance focuses on control, risk management, and budget oversight before and around work; Operations focuses on running, monitoring, and maintaining systems day-to-day."
+      },
+      {
+        "key": "B",
+        "text": "Governance applies only to databases; Operations applies only to servers."
+      },
+      {
+        "key": "C",
+        "text": "Governance is managed by AWS; Operations is managed by the customer."
+      },
+      {
+        "key": "D",
+        "text": "Governance tracks network latency; Operations tracks employee payroll."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Governance** কাজের আগে ও চারপাশের নিয়ন্ত্রণ, ঝুঁকি ও বাজেট দেখে; আর **Operations** সিস্টেমটি প্রতিদিন সঠিকভাবে চলছে কিনা তা মনিটর ও সাপোর্ট করে।"
+  },
+  {
+    "id": 30,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Why does the AWS Well-Architected Framework recommend \"testing systems at production scale\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "On AWS, testing at production scale is mandatory for billing purposes."
+      },
+      {
+        "key": "B",
+        "text": "In the cloud, you can provision production-scale environments on demand, run tests for a few hours, and immediately decommission them to pay only for testing duration."
+      },
+      {
+        "key": "C",
+        "text": "Production scale testing eliminates the need for software security audits."
+      },
+      {
+        "key": "D",
+        "text": "AWS waives all compute charges for any resource named \"test\"."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ক্লাউডে প্রয়োজনের সময় প্রোডাকশন স্কেলের এনভায়রনমেন্ট বানিয়ে কয়েক ঘণ্টা টেস্ট করেই ডিলিট করে দেওয়া যায়—তাই শুধু টেস্টের সময়ের বিল দিলেই চলে।"
+  },
+  {
+    "id": 31,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An organization is auditing its IT operations. The engineers report that 30% of their weekly time is spent replacing failed power supplies, swapping disks, and pulling network cables. What term does AWS use to describe these undifferentiated, repetitive tasks?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Continuous integration"
+      },
+      {
+        "key": "B",
+        "text": "Undifferentiated heavy lifting"
+      },
+      {
+        "key": "C",
+        "text": "Agile delivery"
+      },
+      {
+        "key": "D",
+        "text": "Fault-tolerant computing"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "সার্ভার র‍্যাকিং, নষ্ট ডিস্ক বদলানো বা ক্যাবলিংয়ের মতো একঘেয়ে কাজকে AWS বলে **Undifferentiated heavy lifting**।"
+  },
+  {
+    "id": 32,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following is considered an antipattern (bad practice) under the **Cost Optimization** pillar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Purchasing 3-year Reserved Instances for an oversized, 5% utilized development server without right-sizing first."
+      },
+      {
+        "key": "B",
+        "text": "Using AWS Budgets to alert when monthly spend exceeds $1,000."
+      },
+      {
+        "key": "C",
+        "text": "Deleting unused Elastic IP addresses and unattached EBS volumes."
+      },
+      {
+        "key": "D",
+        "text": "Implementing S3 Lifecycle policies to transition objects to cheaper storage tiers."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "মাত্র ৫% ব্যবহার হওয়া ওভারসাইজড সার্ভারে Right-sizing না করে ৩ বছরের Reserved Instance কেনা একটি বড় অ্যান্টি-প্যাটার্ন।"
+  },
+  {
+    "id": 33,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the primary technical function of the **AWS Schema Conversion Tool (SCT)**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "It converts database schemas, code, views, and stored procedures between different (heterogeneous) database engines."
+      },
+      {
+        "key": "B",
+        "text": "It performs continuous live block-level data replication between identical database engines."
+      },
+      {
+        "key": "C",
+        "text": "It provides a central web dashboard to track migration milestone percentages."
+      },
+      {
+        "key": "D",
+        "text": "It resizes EC2 instance types based on measured memory utilization."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**AWS Schema Conversion Tool (SCT)** দুটি ভিন্ন (Heterogeneous) ডাটাবেজ ইঞ্জিনের মধ্যে স্কিমা, ভিউ ও স্টোরড প্রসিডিউর কনভার্ট করে।"
+  },
+  {
+    "id": 34,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A project manager wants a single, central dashboard to monitor the progress of server migrations across AWS Application Migration Service and database migrations across AWS Database Migration Service across multiple regions. Which service provides this central tracking view?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Migration Hub"
+      },
+      {
+        "key": "B",
+        "text": "AWS CloudWatch"
+      },
+      {
+        "key": "C",
+        "text": "AWS Trusted Advisor"
+      },
+      {
+        "key": "D",
+        "text": "AWS Systems Manager"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "একাধিক টুল ও রিজিওনের মাইগ্রেশনের অগ্রগতি এক জায়গায় দেখার সেন্ট্রাল ড্যাশবোর্ড হলো **AWS Migration Hub**।"
+  },
+  {
+    "id": 35,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A healthcare provider is migrating an on-premises Oracle database to **Amazon Aurora MySQL** (Heterogeneous). The database contains custom PL/SQL stored procedures. Which TWO tools will they require to complete the migration with minimal downtime? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Schema Conversion Tool (AWS SCT)"
+      },
+      {
+        "key": "B",
+        "text": "AWS Database Migration Service (AWS DMS)"
+      },
+      {
+        "key": "C",
+        "text": "AWS Application Migration Service (AWS MGN)"
+      },
+      {
+        "key": "D",
+        "text": "AWS Migration Hub"
+      },
+      {
+        "key": "E",
+        "text": "AWS DataSync"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Oracle থেকে Aurora MySQL (ভিন্ন ইঞ্জিন বা Heterogeneous) মাইগ্রেশনের জন্য স্কিমা কনভার্ট করতে **AWS SCT** এবং লাইভ ডেটা নিতে **AWS DMS**—এই দুটি টুলই লাগবে।"
+  },
+  {
+    "id": 36,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An architect places an Amazon CloudFront content delivery network (CDN) in front of an Amazon S3 static website to cache frequently accessed media files closer to global viewers, decreasing latency from 180ms to 12ms. Which pillar is satisfied?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "B",
+        "text": "Cost Optimization"
+      },
+      {
+        "key": "C",
+        "text": "Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Sustainability"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Amazon CloudFront CDN ব্যবহার করে ক্যাশিংয়ের মাধ্যমে ইউজারদের লেটেন্সি ১৮০ms থেকে ১২ms-এ নামিয়ে আনা **Performance Efficiency**-এর উদাহরণ।"
+  },
+  {
+    "id": 37,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A retail organization re-architects its business around digital subscription products and direct-to-consumer e-commerce, creating new digital revenue streams that were never possible with legacy physical stores. Which AWS CAF transformation domain does this represent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Product"
+      },
+      {
+        "key": "B",
+        "text": "Technology"
+      },
+      {
+        "key": "C",
+        "text": "Process"
+      },
+      {
+        "key": "D",
+        "text": "Organization"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ব্যবসার মূল বিক্রয়যোগ্য পণ্য বা মডেলকে ডিজিটাল সাবস্ক্রিপশনে রূপান্তর করা AWS CAF-এর **Product** ট্রান্সফরমেশন ডোমেইন।"
+  },
+  {
+    "id": 38,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A legacy inventory application is written in an obsolete monolithic programming language. The business wants to modernize it completely into event-driven microservices using AWS Lambda, Amazon API Gateway, and Amazon DynamoDB. Which migration strategy is this?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Refactor"
+      },
+      {
+        "key": "B",
+        "text": "Rehost"
+      },
+      {
+        "key": "C",
+        "text": "Replatform"
+      },
+      {
+        "key": "D",
+        "text": "Repurchase"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "পুরোনো মনোলিথিক কোড নতুন করে Lambda, API Gateway ও DynamoDB দিয়ে ক্লাউড-নেটিভ মাইক্রোসার্ভিসে রূপান্তর করাকে **Refactor** বলে।"
+  },
+  {
+    "id": 39,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A legacy organization wants to transform its product teams from traditional Waterfall project management methodologies into modern Agile and DevOps delivery cultures. Which AWS CAF perspective manages this organizational change?",
+    "options": [
+      {
+        "key": "A",
+        "text": "People"
+      },
+      {
+        "key": "B",
+        "text": "Platform"
+      },
+      {
+        "key": "C",
+        "text": "Operations"
+      },
+      {
+        "key": "D",
+        "text": "Business"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "টিমকে Waterfall থেকে Agile/DevOps সংস্কৃতিতে রূপান্তর করা একটি সাংগঠনিক সংস্কৃতির বিষয়, যা **People** পারসপেক্টিভের অন্তর্ভুক্ত।"
+  },
+  {
+    "id": 40,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the primary difference between \"Right-sizing\" and \"Auto Scaling\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Right-sizing adjusts the size/type of an instance based on usage; Auto Scaling adjusts the count/number of instances based on traffic."
+      },
+      {
+        "key": "B",
+        "text": "Right-sizing is automated; Auto Scaling is purely manual."
+      },
+      {
+        "key": "C",
+        "text": "Right-sizing applies only to storage; Auto Scaling applies only to databases."
+      },
+      {
+        "key": "D",
+        "text": "Right-sizing increases instances; Auto Scaling terminates instances."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Right-sizing** ইনস্ট্যান্সের আকার (Size) পরিবর্তন করে; আর **Auto Scaling** চাহিদা অনুযায়ী ইনস্ট্যান্সের সংখ্যা (Count) বাড়ায় বা কমায়।"
+  },
+  {
+    "id": 41,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following phrases is the hallmark definition of the **Cost Optimization** pillar in the Well-Architected Framework?",
+    "options": [
+      {
+        "key": "A",
+        "text": "\"Deliver business value at the lowest price point\""
+      },
+      {
+        "key": "B",
+        "text": "\"Recover quickly and perform consistently\""
+      },
+      {
+        "key": "C",
+        "text": "\"Protect data, systems, and assets\""
+      },
+      {
+        "key": "D",
+        "text": "\"Run and monitor systems day-to-day\""
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Well-Architected Framework অনুযায়ী Cost Optimization পিলারের মূল সংজ্ঞা হলো: *\"Deliver business value at the lowest price point\"*।"
+  },
+  {
+    "id": 42,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "In the AWS Cloud Practitioner curriculum, what does the term \"Agility\" specifically measure?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The number of physical servers inside an Availability Zone."
+      },
+      {
+        "key": "B",
+        "text": "The speed and time required to innovate, experiment, and deliver new business solutions."
+      },
+      {
+        "key": "C",
+        "text": "The network bandwidth between regions."
+      },
+      {
+        "key": "D",
+        "text": "The storage capacity of an Amazon S3 bucket."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ক্লাউডে **Agility** পরিমাপ করে নতুন কিছু উদ্ভাবন, পরীক্ষা ও বাজারে আনার গতি ও সময় (Speed & Time)।"
+  },
+  {
+    "id": 43,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A media company reviews its S3 storage utilization and establishes Lifecycle policies to automatically move raw footage that is older than 90 days to lower-power cold archive tiers (S3 Glacier Flexible Archive), significantly reducing data center energy utilization. Which pillar is being advanced?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sustainability"
+      },
+      {
+        "key": "B",
+        "text": "Security"
+      },
+      {
+        "key": "C",
+        "text": "Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Operational Excellence"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অব্যবহৃত ডেটা কম বিদ্যুৎ-খরচের কোল্ড স্টোরেজ (Glacier) টিয়ারে সরিয়ে শক্তির অপচয় কমানো **Sustainability** পিলারের লক্ষ্য।"
+  },
+  {
+    "id": 44,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which general design principle of the Well-Architected Framework enables businesses to make small, reversible architectural decisions over time rather than freezing designs based on early speculation?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Allow for evolutionary architectures"
+      },
+      {
+        "key": "B",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "C",
+        "text": "Implement a strong identity foundation"
+      },
+      {
+        "key": "D",
+        "text": "Keep people away from data"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "শুরুতেই সব ফিক্স না করে সময়ের সাথে সাথে ছোট ও নিরাপদ পরিবর্তনের সুযোগ রাখাকে **Allow for evolutionary architectures** বলে।"
+  },
+  {
+    "id": 45,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A retailer runs weekly flash sales lasting exactly 2 hours every Thursday. During the sale, web traffic increases tenfold. The company configures an Auto Scaling group to add 15 EC2 instances at the start of the sale and terminate them immediately after. Which metric is primarily being addressed here?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agility (time to deliver features)"
+      },
+      {
+        "key": "B",
+        "text": "Elasticity (matching capacity to fluctuating demand)"
+      },
+      {
+        "key": "C",
+        "text": "High Availability (disaster recovery)"
+      },
+      {
+        "key": "D",
+        "text": "Governance (compliance tracking)"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ফ্ল্যাশ সেলের ২ ঘণ্টায় ১৫টি ইনস্ট্যান্স যোগ হওয়া এবং সেল শেষে তা ডিলিট হয়ে যাওয়া সরাসরি **Elasticity** (চাহিদার সাথে ক্যাপাসিটি ওঠানামা)।"
+  },
+  {
+    "id": 46,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A financial firm is beginning the **Assess** phase of its cloud migration. They need to discover their on-premises server inventory and generate an executive financial comparison business case. Which TWO services should they use? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Application Discovery Service"
+      },
+      {
+        "key": "B",
+        "text": "AWS Migration Evaluator"
+      },
+      {
+        "key": "C",
+        "text": "AWS Application Migration Service (MGN)"
+      },
+      {
+        "key": "D",
+        "text": "AWS Database Migration Service (DMS)"
+      },
+      {
+        "key": "E",
+        "text": "AWS Pricing Calculator"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "Assess ধাপে সার্ভারের তালিকা তৈরি করতে **AWS Application Discovery Service** এবং তুলনামূলক আর্থিক বিজনেস কেস তৈরি করতে **AWS Migration Evaluator** ব্যবহার হয়।"
+  },
+  {
+    "id": 47,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A manufacturer plans to leave its data center. Before approving the migration, the executive board wants a financial business case that compares current on-premises total cost of ownership against projected AWS cloud costs. Which service is designed specifically to generate this comparison report?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Migration Evaluator"
+      },
+      {
+        "key": "B",
+        "text": "AWS Application Discovery Service"
+      },
+      {
+        "key": "C",
+        "text": "AWS Migration Hub"
+      },
+      {
+        "key": "D",
+        "text": "AWS Cost Explorer"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অন-প্রিমিসেস বনাম AWS খরচের তুলনামূলক আর্থিক বিজনেস কেস ও ROI রিপোর্ট তৈরি করে **AWS Migration Evaluator**।"
+  },
+  {
+    "id": 48,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which AWS service is officially recommended as the primary automated lift-and-shift solution for migrating physical, virtual, and cloud-based servers to AWS with minimal downtime?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Application Migration Service (AWS MGN)"
+      },
+      {
+        "key": "B",
+        "text": "AWS Database Migration Service (AWS DMS)"
+      },
+      {
+        "key": "C",
+        "text": "AWS Migration Hub"
+      },
+      {
+        "key": "D",
+        "text": "AWS DataSync"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সার্ভার Lift-and-Shift (Rehost) করার জন্য AWS-এর অফিশিয়াল প্রাইমারি সার্ভিস হলো **AWS Application Migration Service (AWS MGN)**।"
+  },
+  {
+    "id": 49,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following costs is completely ELIMINATED when an organization shuts down its physical on-premises data center and moves entirely to AWS?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Data center physical security and HVAC facility costs"
+      },
+      {
+        "key": "B",
+        "text": "Data encryption and cybersecurity costs"
+      },
+      {
+        "key": "C",
+        "text": "Employee cloud training costs"
+      },
+      {
+        "key": "D",
+        "text": "Application monitoring and log management costs"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ডাটা সেন্টার বন্ধ করলে ভবনের ফিজিক্যাল সিকিউরিটি, ভাড়া এবং HVAC (বিদ্যুৎ/কুলিং) খরচ ১০০% **Eliminate** হয়ে যায়; কিন্তু এনক্রিপশন, ট্রেনিং ও মনিটরিং খরচ ক্লাউডে স্থানান্তরিত হয়।"
+  },
+  {
+    "id": 50,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company wants to review its mission-critical workload against AWS best practices by answering a structured series of questions in the AWS Management Console to produce an actionable remediation roadmap. Which service should they use?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Trusted Advisor"
+      },
+      {
+        "key": "B",
+        "text": "AWS Well-Architected Tool"
+      },
+      {
+        "key": "C",
+        "text": "Amazon Inspector"
+      },
+      {
+        "key": "D",
+        "text": "AWS Config"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "কনসোলে বসে কাঠামোগত প্রশ্নমালার উত্তর দিয়ে আর্কিটেকচার উন্নতির রোডম্যাপ পাওয়া যায় **AWS Well-Architected Tool**-এর মাধ্যমে।"
+  },
+  {
+    "id": 51,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "When taking the AWS Certified Cloud Practitioner exam, what is the recommended strategy when reading AWS Cloud Adoption Framework (AWS CAF) questions?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Identify whether the question asks about WHO is responsible (Perspective), WHAT is changing (Domain), or WHEN it happens in the timeline (Phase)."
+      },
+      {
+        "key": "B",
+        "text": "Always select the Operations perspective whenever servers are mentioned."
+      },
+      {
+        "key": "C",
+        "text": "Assume that all CAF questions refer to the Well-Architected Tool."
+      },
+      {
+        "key": "D",
+        "text": "Disregard business perspectives because the exam only covers engineering."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS CAF প্রশ্নের দ্রুত সমাধানের কৌশল হলো প্রথমে স্তরটি চেনা: **WHO** (Perspective), **WHAT** (Domain), নাকি **WHEN** (Phase)।"
+  },
+  {
+    "id": 52,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "When an exam question scenario describes: *\"A company must protect data at rest and in transit, and maintain audit logs to verify who took which actions,\"* which pillar is being tested?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Security"
+      },
+      {
+        "key": "B",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "C",
+        "text": "Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Performance Efficiency"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ডেটা এনক্রিপশন (at rest & in transit) এবং কে কী করেছে তার অডিট লগ রাখা সরাসরি **Security** পিলারের কাজ।"
+  },
+  {
+    "id": 53,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following best describes the cloud concept of \"trading capital expense for variable expense\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Paying an upfront fee for hardware and leasing data center space."
+      },
+      {
+        "key": "B",
+        "text": "Paying only for consumed computing resources on demand instead of investing in depreciating physical infrastructure upfront."
+      },
+      {
+        "key": "C",
+        "text": "Eliminating all operational costs from an organization's budget."
+      },
+      {
+        "key": "D",
+        "text": "Swapping software licenses between cloud providers."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "অগ্রিম বড় হার্ডওয়্যার খরচের (CapEx) বদলে কেবল যতটুকু কম্পিউটিং ব্যবহার করা হয় তার বিল দেওয়াই হলো *Trading capital expense for variable expense*।"
+  },
+  {
+    "id": 54,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An organization moves its web application to Amazon EC2 without code modifications, but migrates its self-hosted MySQL database to **Amazon RDS for MySQL** to eliminate database administration overhead. Which migration strategy describes what happened to the **database**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Replatform"
+      },
+      {
+        "key": "B",
+        "text": "Rehost"
+      },
+      {
+        "key": "C",
+        "text": "Refactor"
+      },
+      {
+        "key": "D",
+        "text": "Retain"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অ্যাপ কোড অপরিবর্তিত রেখে সেলফ-হোস্টেড MySQL ডাটাবেজকে ম্যানেজড **Amazon RDS**-এ নেওয়া ডাটাবেজের ক্ষেত্রে **Replatform**।"
+  },
+  {
+    "id": 55,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A banking application is engineered to automatically detect server failure and seamlessly route traffic to standby instances with zero downtime, maintaining 99.999% availability. Which cloud value benefit does this objective fall under?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operational resilience"
+      },
+      {
+        "key": "B",
+        "text": "Staff productivity"
+      },
+      {
+        "key": "C",
+        "text": "Economies of scale"
+      },
+      {
+        "key": "D",
+        "text": "Business agility"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সার্ভার ফেইল করলে অটোমেটিক স্ট্যান্ডবাই ইনস্ট্যান্সে সুইচ হয়ে ৯৯.৯৯৯% আপটাইম ধরে রাখাকে **Operational resilience** বলে।"
+  },
+  {
+    "id": 56,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Why does the Well-Architected Framework emphasize architectural trade-offs?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Because cloud architectures can never be secure and reliable simultaneously."
+      },
+      {
+        "key": "B",
+        "text": "Because the six pillars are competing priorities; optimizing for one pillar (e.g., extreme reliability through multi-region replication) often impacts cost or performance."
+      },
+      {
+        "key": "C",
+        "text": "Because AWS prohibits customers from implementing all six pillars at the same time."
+      },
+      {
+        "key": "D",
+        "text": "Because trade-offs are required by international data protection laws."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "৬টি পিলার অনেক সময় পরস্পরের সাথে আপস (Trade-off) দাবি করে—যেমন অতি উচ্চ রিলায়েবিলিটি চাইলে খরচ বাড়ে।"
+  },
+  {
+    "id": 57,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A retail chain is migrating an on-premises **Microsoft SQL Server** database to **Amazon Aurora PostgreSQL** (Heterogeneous migration). The database contains thousands of tables, views, and complex proprietary stored procedures. Which combination of tools is required?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Schema Conversion Tool (SCT) and AWS Database Migration Service (DMS)"
+      },
+      {
+        "key": "B",
+        "text": "AWS Application Migration Service (MGN) and AWS Migration Hub"
+      },
+      {
+        "key": "C",
+        "text": "AWS Snowball Edge and AWS DataSync"
+      },
+      {
+        "key": "D",
+        "text": "AWS Application Discovery Service and AWS Config"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "SQL Server থেকে Aurora PostgreSQL ভিন্ন ইঞ্জিন (Heterogeneous) হওয়ায় **AWS SCT** (স্কিমা ও Stored Procedure রূপান্তর) এবং **AWS DMS** (ডেটা মাইগ্রেশন) উভয়ই লাগবে।"
+  },
+  {
+    "id": 58,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Why can't **AWS Cost Explorer** be used to forecast the business case for a company that currently has 100% of its infrastructure on-premises?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost Explorer only analyzes historical actual spend from an active AWS account, which does not exist prior to migration."
+      },
+      {
+        "key": "B",
+        "text": "Cost Explorer is only available for Enterprise Support plan customers."
+      },
+      {
+        "key": "C",
+        "text": "Cost Explorer can only analyze Amazon S3 storage costs."
+      },
+      {
+        "key": "D",
+        "text": "Cost Explorer cannot export data to CSV format."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**AWS Cost Explorer** কেবল একটি সক্রিয় AWS অ্যাকাউন্টের অতীতের আসল খরচ (Historical spend) বিশ্লেষণ করে; প্রি-মাইগ্রেশনে কোনো AWS বিল না থাকায় এটি কাজ করবে না।"
+  },
+  {
+    "id": 59,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company wants to evaluate potential savings before deploying a hypothetical new architecture on AWS. They do not have an active AWS account and have no historical usage data. Which free tool allows them to estimate monthly costs for planned AWS architectures?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Cost Explorer"
+      },
+      {
+        "key": "B",
+        "text": "AWS Pricing Calculator"
+      },
+      {
+        "key": "C",
+        "text": "AWS Budgets"
+      },
+      {
+        "key": "D",
+        "text": "AWS Compute Optimizer"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ক্লাউডে যাওয়ার আগে সম্ভাব্য নতুন আর্কিটেকচারের মাসিক খরচ হিসাব করার ফ্রি টুল হলো **AWS Pricing Calculator**।"
+  },
+  {
+    "id": 60,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Before migrating servers to AWS, an architect needs an automated tool to discover on-premises server specifications, CPU/memory performance utilization, and network communication dependencies between applications. Which service should they deploy?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Application Discovery Service"
+      },
+      {
+        "key": "B",
+        "text": "AWS Pricing Calculator"
+      },
+      {
+        "key": "C",
+        "text": "AWS Schema Conversion Tool"
+      },
+      {
+        "key": "D",
+        "text": "AWS Budgets"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অন-প্রিমিসেস সার্ভারের স্পেসিফিকেশন, CPU/RAM ব্যবহার ও নেটওয়ার্ক ডিপেন্ডেন্সি স্বয়ংক্রিয়ভাবে খুঁজে বের করে **AWS Application Discovery Service**।"
+  },
+  {
+    "id": 61,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "According to the official AWS Cloud Practitioner exam guide, which TWO benefits are part of the canonical \"Six Advantages of Cloud Computing\"? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop spending money running and maintaining data centers"
+      },
+      {
+        "key": "B",
+        "text": "Eliminate data encryption requirements"
+      },
+      {
+        "key": "C",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "D",
+        "text": "Guaranteed zero network latency worldwide"
+      },
+      {
+        "key": "E",
+        "text": "Unlimited complimentary storage for enterprise accounts"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "ক্লাউডের অফিশিয়াল ৬টি সুবিধার মধ্যে রয়েছে: *Stop spending money running and maintaining data centers* এবং *Stop guessing capacity*।"
+  },
+  {
+    "id": 62,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An IT director argues that moving to the cloud will \"eliminate all costs.\" Why is this statement incorrect according to official AWS economics?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cloud computing only reduces costs for enterprise support customers."
+      },
+      {
+        "key": "B",
+        "text": "Cloud computing shifts capital expenses (CapEx) into variable operating expenses (OpEx); it does not eliminate expenses entirely."
+      },
+      {
+        "key": "C",
+        "text": "Cloud computing increases fixed hardware costs over time."
+      },
+      {
+        "key": "D",
+        "text": "AWS requires upfront 5-year contracts for all services."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ক্লাউড কখনো সব খরচ শূন্য করে না; এটি কেবল অগ্রিম মূলধনী খরচকে (CapEx) ব্যবহারভিত্তিক অপারেটিং খরচে (OpEx) রূপান্তর করে।"
+  },
+  {
+    "id": 63,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A multinational logistics corporation wants to deploy its customer tracking web application to users in North America, Europe, Australia, and East Asia with minimal latency without constructing physical facilities in those continents. Which advantage of cloud computing applies?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Go global in minutes"
+      },
+      {
+        "key": "B",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "C",
+        "text": "Benefit from massive economies of scale"
+      },
+      {
+        "key": "D",
+        "text": "Trade capital expense for variable expense"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "নিজস্ব ডাটা সেন্টার না বানিয়েই বিশ্বজুড়ে (উত্তর আমেরিকা, ইউরোপ, অস্ট্রেলিয়া, এশিয়া) কম লেটেন্সিতে অ্যাপ ছড়িয়ে দেওয়াকে **Go global in minutes** বলে।"
+  },
+  {
+    "id": 64,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A movie studio needs to transfer 300 Terabytes of raw video footage from a remote filming location with no internet connectivity to Amazon S3. Which AWS solution is specifically designed for physical, offline bulk data transfer?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Direct Connect"
+      },
+      {
+        "key": "B",
+        "text": "AWS Snowball Edge"
+      },
+      {
+        "key": "C",
+        "text": "AWS Database Migration Service"
+      },
+      {
+        "key": "D",
+        "text": "AWS Storage Gateway"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ইন্টারনেটবিহীন প্রত্যন্ত এলাকা থেকে ৩০০ টেরাবাইট অফলাইন ডেটা ফিজিক্যালি AWS-এ পাঠানোর ডিভাইস হলো **AWS Snowball Edge**।"
+  },
+  {
+    "id": 65,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following sets represents the three **Business Capabilities** perspectives of the AWS Cloud Adoption Framework?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Business, People, and Governance"
+      },
+      {
+        "key": "B",
+        "text": "Platform, Security, and Operations"
+      },
+      {
+        "key": "C",
+        "text": "Envision, Align, and Launch"
+      },
+      {
+        "key": "D",
+        "text": "Technology, Process, and Organization"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS CAF-এর ৩টি Business Capabilities পারসপেক্টিভ হলো: **Business, People, এবং Governance**।"
+  },
+  {
+    "id": 66,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A media creation agency can now test 10 different video encoding configurations concurrently within a single afternoon, terminating failed tests after 15 minutes at a total cost of $5. Previously, testing required ordering hardware quotes. Which benefit does this demonstrate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Increased speed and agility"
+      },
+      {
+        "key": "B",
+        "text": "Economies of scale"
+      },
+      {
+        "key": "C",
+        "text": "Dedicated tenancy"
+      },
+      {
+        "key": "D",
+        "text": "Operational resilience"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "একই বিকেলে ১০টি কনফিগারেশন মাত্র ৫ ডলারে টেস্ট করতে পারা **Increased speed and agility**-এর উৎকৃষ্ট উদাহরণ।"
+  },
+  {
+    "id": 67,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company conducts cross-functional workshops across executive, HR, financial, and technical leadership to identify organizational capability gaps and address stakeholder concerns before launching cloud initiatives. Which AWS CAF phase does this represent?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Align"
+      },
+      {
+        "key": "B",
+        "text": "Envision"
+      },
+      {
+        "key": "C",
+        "text": "Launch"
+      },
+      {
+        "key": "D",
+        "text": "Scale"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "প্রজেক্ট শুরুর আগে দক্ষতার ফাঁকফোকর (Capability gaps) ও স্টেকহোল্ডারদের উদ্বেগ চিহ্নিত করা **Align** ফেজের কাজ।"
+  },
+  {
+    "id": 68,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company introduces Infrastructure as Code (IaC) using AWS CloudFormation, automated continuous integration/continuous delivery (CI/CD) pipelines, and standard rollback scripts for all application deployments. Which pillar does this belong to?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "B",
+        "text": "Reliability"
+      },
+      {
+        "key": "C",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "D",
+        "text": "Security"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "IaC (CloudFormation), CI/CD পাইপলাইন ও স্ট্যান্ডার্ড রোলব্যাক স্ক্রিপ্ট **Operational Excellence** পিলারের অংশ।"
+  },
+  {
+    "id": 69,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An enterprise compliance team defines security baselines, manages data protection and encryption standards, enforces identity governance, and configures automated threat detection. Which AWS CAF perspective does this fall under?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Security"
+      },
+      {
+        "key": "B",
+        "text": "Platform"
+      },
+      {
+        "key": "C",
+        "text": "Governance"
+      },
+      {
+        "key": "D",
+        "text": "Operations"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সিকিউরিটি বেজলাইন, এনক্রিপশন, আইডেন্টিটি গভর্ন্যান্স ও থ্রেট ডিটেকশন **Security** পারসপেক্টিভের কাজ।"
+  },
+  {
+    "id": 70,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "Which TWO of the following expenses are considered Capital Expenditures (CapEx) in on-premises IT environments? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Purchasing physical enterprise server racks and storage area networks (SAN)"
+      },
+      {
+        "key": "B",
+        "text": "Paying monthly pay-as-you-go AWS CloudTrail ingestion bills"
+      },
+      {
+        "key": "C",
+        "text": "Constructing or purchasing dedicated data center real estate"
+      },
+      {
+        "key": "D",
+        "text": "Paying hourly rates for Amazon EC2 On-Demand instances"
+      },
+      {
+        "key": "E",
+        "text": "Paying monthly software-as-a-service (SaaS) subscription invoices"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "C"
+    ],
+    "explanation": "ফিজিক্যাল সার্ভার র‍্যাক/SAN কেনা এবং ডাটা সেন্টারের জমি/বিল্ডিং তৈরি করা অন-প্রিমিসেসে **Capital Expenditure (CapEx)** হিসেবে গণ্য হয়।"
+  },
+  {
+    "id": 71,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A startup launches a video streaming service. During the first month, they have 500 users, but in the second month, their app goes viral and reaches 2 million users. They did not purchase any physical servers in advance, and their infrastructure automatically expanded to handle the sudden load. Which advantage of cloud computing does this demonstrate?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Stop guessing capacity"
+      },
+      {
+        "key": "B",
+        "text": "Go global in minutes"
+      },
+      {
+        "key": "C",
+        "text": "Operational resilience"
+      },
+      {
+        "key": "D",
+        "text": "Staff productivity"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "আগে থেকে সার্ভারের সংখ্যা আন্দাজ না করেই ইউজার ৫০০ থেকে ২ মিলিয়নে যাওয়ার পর পরিকাঠামো সম্প্রসারিত হওয়া **Stop guessing capacity**-এর উদাহরণ।"
+  },
+  {
+    "id": 72,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "Which TWO activities belong specifically to the **Governance** perspective of the AWS CAF? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Managing cloud financial investments and tracking cloud spend against departmental budgets (FinOps)"
+      },
+      {
+        "key": "B",
+        "text": "Managing organizational risk and regulatory compliance obligations"
+      },
+      {
+        "key": "C",
+        "text": "Developing microservices using AWS Lambda and Python"
+      },
+      {
+        "key": "D",
+        "text": "Architecting cross-region VPC peering connections"
+      },
+      {
+        "key": "E",
+        "text": "Delivering company-wide cloud certification training programs"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B"
+    ],
+    "explanation": "বাজেটের বিপরীতে ক্লাউড খরচ ট্র্যাক করা (FinOps) এবং ঝুঁকি ও আইনি কমপ্লায়েন্স পরিচালনা করা **Governance** পারসপেক্টিভের কাজ।"
+  },
+  {
+    "id": 73,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A database administrator needs to migrate an on-premises **Oracle database** to an **Oracle database on Amazon RDS** (Homogeneous migration). The business requires the source database to remain fully operational and accessible to end users with minimal downtime during cutover. Which AWS service is required?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Database Migration Service (AWS DMS) only"
+      },
+      {
+        "key": "B",
+        "text": "AWS Schema Conversion Tool (AWS SCT) only"
+      },
+      {
+        "key": "C",
+        "text": "Both AWS SCT and AWS DMS"
+      },
+      {
+        "key": "D",
+        "text": "AWS Application Migration Service (AWS MGN)"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Oracle থেকে Oracle (একই ইঞ্জিন বা Homogeneous) মাইগ্রেশনের জন্য স্কিমা একই থাকায় **শুধুমাত্র AWS DMS** যথেষ্ট।"
+  },
+  {
+    "id": 74,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Under the AWS Cloud Adoption Framework, what are the four foundational **Transformation Domains** that describe what is changing across the organization?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Technology, Process, Organization, and Product"
+      },
+      {
+        "key": "B",
+        "text": "Compute, Storage, Database, and Network"
+      },
+      {
+        "key": "C",
+        "text": "Envision, Align, Launch, and Scale"
+      },
+      {
+        "key": "D",
+        "text": "Rehost, Replatform, Refactor, and Repurchase"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "AWS CAF-এর ৪টি ট্রান্সফরমেশন ডোমেইন হলো: **Technology, Process, Organization, এবং Product**।"
+  },
+  {
+    "id": 75,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An enterprise decides to decommission its self-hosted on-premises CRM software and switches entirely to a third-party software-as-a-service (SaaS) subscription platform (Salesforce). Which migration strategy did they utilize?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Repurchase"
+      },
+      {
+        "key": "B",
+        "text": "Refactor"
+      },
+      {
+        "key": "C",
+        "text": "Replatform"
+      },
+      {
+        "key": "D",
+        "text": "Relocate"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "নিজস্ব CRM বাদ দিয়ে সরাসরি থার্ড-পার্টি SaaS (Salesforce) কেনাকে **Repurchase** (Drop and Shop) বলে।"
+  },
+  {
+    "id": 76,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which AWS CAF perspective is primarily responsible for aligning cloud investments with strategic business models, measuring financial return on investment (ROI), and monetizing enterprise data assets?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Business"
+      },
+      {
+        "key": "B",
+        "text": "Platform"
+      },
+      {
+        "key": "C",
+        "text": "Governance"
+      },
+      {
+        "key": "D",
+        "text": "Operations"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "ব্যবসায়িক মডেলের সাথে ক্লাউড বিনিয়োগ মেলানো এবং ROI পরিমাপ করা **Business** পারসপেক্টিভের দায়িত্ব।"
+  },
+  {
+    "id": 77,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which pillar of the AWS Well-Architected Framework focuses on running and monitoring systems day-to-day, making small reversible changes, and continually improving processes and procedures?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reliability"
+      },
+      {
+        "key": "B",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "C",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "D",
+        "text": "Security"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "দৈনন্দিন সিস্টেম পরিচালনা, মনিটরিং এবং কাজের প্রক্রিয়ার ক্রমাগত উন্নতি সাধন **Operational Excellence** পিলারের মূল বিষয়।"
+  },
+  {
+    "id": 78,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An IT team evaluates three legacy data center assets: 1. A server supporting an old holiday contest from 2018 with no users -> Decommissioned. 2. A mission-critical database that must remain on-premises for 2 years due to strict regulatory data residency laws -> Left in place. 3. A commercial off-the-shelf HR application replaced by an external SaaS subscription. Which three migration strategies correspond to these actions in order?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retire, Retain, Repurchase"
+      },
+      {
+        "key": "B",
+        "text": "Rehost, Relocate, Refactor"
+      },
+      {
+        "key": "C",
+        "text": "Retain, Retire, Replatform"
+      },
+      {
+        "key": "D",
+        "text": "Replatform, Rehost, Repurchase"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "অব্যবহৃত সার্ভার বন্ধ = **Retire**; আইনি কারণে রেখে দেওয়া = **Retain**; SaaS দিয়ে বদলানো = **Repurchase**।"
+  },
+  {
+    "id": 79,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": true,
+    "selectCount": 4,
+    "question": "According to the official AWS Cloud Adoption Framework (AWS CAF), which FOUR items represent the framework's canonical **Business Outcomes**? (Choose four)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Reduced business risk"
+      },
+      {
+        "key": "B",
+        "text": "Improved environmental, social, and governance (ESG) performance"
+      },
+      {
+        "key": "C",
+        "text": "Increased revenue"
+      },
+      {
+        "key": "D",
+        "text": "Increased operational efficiency"
+      },
+      {
+        "key": "E",
+        "text": "Guaranteed 100% zero operational expenditure"
+      },
+      {
+        "key": "F",
+        "text": "Complete elimination of all shared responsibility requirements"
+      }
+    ],
+    "correctAnswers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "explanation": "AWS CAF-এর ৪টি অফিশিয়াল Business Outcomes হলো: **Reduced business risk, Improved ESG performance, Increased revenue, এবং Increased operational efficiency**।"
+  },
+  {
+    "id": 80,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the fundamental difference in purpose between the **AWS Cloud Adoption Framework (AWS CAF)** and the **AWS Well-Architected Framework**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS CAF guides overall organizational transformation, people, culture, and governance; the Well-Architected Framework guides the architectural design of specific technical workloads."
+      },
+      {
+        "key": "B",
+        "text": "AWS CAF is for billing only; the Well-Architected Framework is for security only."
+      },
+      {
+        "key": "C",
+        "text": "AWS CAF is an AWS console software tool; the Well-Architected Framework is a third-party product."
+      },
+      {
+        "key": "D",
+        "text": "AWS CAF applies only after migration is complete; the Well-Architected Framework applies only before migration starts."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**AWS CAF** পুরো প্রতিষ্ঠানের মানুষ, সংস্কৃতি ও গভর্ন্যান্স নিয়ে কাজ করে; আর **Well-Architected Framework** নির্দিষ্ট ওয়ার্কলোডের টেকনিক্যাল ডিজাইন নিয়ে কাজ করে।"
+  },
+  {
+    "id": 81,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which of the following statements about **AWS Migration Hub** is TRUE?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Migration Hub is a tracking dashboard; it does not actually move servers or data itself."
+      },
+      {
+        "key": "B",
+        "text": "AWS Migration Hub automatically rewrites legacy code into serverless functions."
+      },
+      {
+        "key": "C",
+        "text": "AWS Migration Hub replaces the need for AWS Database Migration Service."
+      },
+      {
+        "key": "D",
+        "text": "AWS Migration Hub is a paid hardware appliance used for offline physical data transfer."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**AWS Migration Hub** কেবল একটি ট্র্যাকিং ড্যাশবোর্ড—এটি নিজে কখনো কোনো সার্ভার বা ডেটা স্থানান্তর করে না।"
+  },
+  {
+    "id": 82,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An analytics workload takes 6 hours to run on a general-purpose instance family. The team reconfigures the job to run on a compute-optimized instance family with an Amazon ElastiCache layer, reducing execution time to 45 minutes while staying within budget. Which pillar is primarily reflected here?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost Optimization"
+      },
+      {
+        "key": "B",
+        "text": "Performance Efficiency"
+      },
+      {
+        "key": "C",
+        "text": "Reliability"
+      },
+      {
+        "key": "D",
+        "text": "Sustainability"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "Compute-optimized ইনস্ট্যান্স ও ElastiCache দিয়ে বাজেটের ভেতরে থেকেই কাজ ৬ ঘণ্টার বদলে ৪৫ মিনিটে নামিয়ে আনা **Performance Efficiency**।"
+  },
+  {
+    "id": 83,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which pillar of the AWS Well-Architected Framework was added in late 2021 to address environmental impacts and energy reduction in cloud architectures?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Cost Optimization"
+      },
+      {
+        "key": "B",
+        "text": "Sustainability"
+      },
+      {
+        "key": "C",
+        "text": "Resilience"
+      },
+      {
+        "key": "D",
+        "text": "Operational Excellence"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "২০২১ সালের শেষ দিকে পরিবেশগত প্রভাব ও জ্বালানি খরচ কমানোর জন্য **Sustainability** পিলারটি যুক্ত করা হয়।"
+  },
+  {
+    "id": 84,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A company hires an external cloud consulting partner to build and deploy its AWS applications. After the contract ends, internal staff cannot maintain the cloud infrastructure because no internal cloud training or enablement was conducted. Why did hiring a partner fail to resolve the company's **People** perspective gap?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The People perspective requires closing internal skill gaps and fostering organizational cloud fluency so internal teams can operate the cloud sustainably."
+      },
+      {
+        "key": "B",
+        "text": "External partners are legally forbidden from accessing AWS accounts."
+      },
+      {
+        "key": "C",
+        "text": "The People perspective only applies to human resources software."
+      },
+      {
+        "key": "D",
+        "text": "Partners only work within the Security perspective."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "বাইরের পার্টনার দিয়ে কাজ করালে অভ্যন্তরীণ কর্মীদের দক্ষতা বাড়ে না; **People** গ্যাপ পূরণের জন্য নিজেদের কর্মীদের ক্লাউড ট্রেনিং ও দক্ষতা গড়ে তুলতে হয়।"
+  },
+  {
+    "id": 85,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Which AWS CAF perspective handles software license management to ensure that on-premises licenses brought to AWS comply with vendor agreements?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Governance"
+      },
+      {
+        "key": "B",
+        "text": "Platform"
+      },
+      {
+        "key": "C",
+        "text": "Operations"
+      },
+      {
+        "key": "D",
+        "text": "People"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সফটওয়্যার লাইসেন্স কমপ্লায়েন্স ও ভেন্ডর চুক্তি তদারকি করা **Governance** পারসপেক্টিভের কাজ।"
+  },
+  {
+    "id": 86,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A national tax authority experiences extreme traffic on the final three days of the tax filing deadline, followed by an immediate 90% drop in traffic for the rest of the year. Which characteristic of AWS cloud computing allows them to scale up for the deadline and scale down immediately afterwards?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Agility"
+      },
+      {
+        "key": "B",
+        "text": "Elasticity"
+      },
+      {
+        "key": "C",
+        "text": "High Availability"
+      },
+      {
+        "key": "D",
+        "text": "Global Reach"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "ট্যাক্স ডেডলাইনের ৩ দিনে ট্রাফিক অনুযায়ী স্কেল আপ হয়ে পরদিনই ৯০% স্কেল ডাউন হওয়া **Elasticity**-এর নিখুঁত উদাহরণ।"
+  },
+  {
+    "id": 87,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "During an initial server discovery audit, an IT team discovers 15 legacy virtual machines in the data center that have had zero active connections, zero CPU activity, and no user logins for the past two years. The company decides to permanently shut down and delete these workloads. Which migration strategy is this?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Retire"
+      },
+      {
+        "key": "B",
+        "text": "Retain"
+      },
+      {
+        "key": "C",
+        "text": "Relocate"
+      },
+      {
+        "key": "D",
+        "text": "Rehost"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "গত ২ বছর ধরে অব্যবহৃত পড়ে থাকা ১৫টি ভার্চুয়াল মেশিন চিরতরে বন্ধ ও ডিলিট করে দেওয়াকে **Retire** বলে।"
+  },
+  {
+    "id": 88,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An enterprise initiates a cloud adoption program. While the infrastructure engineering team has mastered AWS, the IT operations staff has never managed cloud environments, lacks cloud training, and expresses open hesitation to adopt modern practices. Which AWS CAF perspective directly addresses this gap?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operations"
+      },
+      {
+        "key": "B",
+        "text": "People"
+      },
+      {
+        "key": "C",
+        "text": "Governance"
+      },
+      {
+        "key": "D",
+        "text": "Platform"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "টিমের নাম `IT operations staff` হলেও আসল সমস্যা হলো ট্রেনিংয়ের অভাব ও অনীহা—যা **People** পারসপেক্টিভের আওতায় পড়ে।"
+  },
+  {
+    "id": 89,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Under the Amazon EC2 \"License Included\" model, how is software licensing billed?",
+    "options": [
+      {
+        "key": "A",
+        "text": "The customer must pay an annual lump-sum licensing fee directly to the vendor."
+      },
+      {
+        "key": "B",
+        "text": "AWS bundles the operating system and software license into the hourly instance rate, and billing stops when the instance is stopped."
+      },
+      {
+        "key": "C",
+        "text": "The customer must supply their own volume licensing key."
+      },
+      {
+        "key": "D",
+        "text": "Licenses are billed on a fixed monthly subscription regardless of instance state."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "**License Included** মডেলে AWS প্রতি ঘণ্টার বিলের সাথেই লাইসেন্স ফি যুক্ত করে দেয় এবং ইনস্ট্যান্স বন্ধ করলেই বিল কাটা বন্ধ হয়।"
+  },
+  {
+    "id": 90,
+    "module": "Module 3: Migration Strategies (7 Rs) & Tools",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "An insurance company moves its Java application to EC2 with zero code changes, but replaces its self-hosted PostgreSQL database with Amazon Aurora PostgreSQL. What migration strategies were applied to the application and the database respectively?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Application: Rehost; Database: Replatform"
+      },
+      {
+        "key": "B",
+        "text": "Application: Replatform; Database: Rehost"
+      },
+      {
+        "key": "C",
+        "text": "Application: Refactor; Database: Repurchase"
+      },
+      {
+        "key": "D",
+        "text": "Application: Relocate; Database: Retain"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "জাভা অ্যাপ কোড ছাড়াই EC2-তে নেওয়া হয়েছে (**Rehost**), আর ডাটাবেজ ম্যানেজড Aurora-তে নেওয়া হয়েছে (**Replatform**)।"
+  },
+  {
+    "id": 91,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A cloud engineering team uses AWS Control Tower to build a multi-account structure, configures standardized VPC networking landing zones, and creates automated infrastructure pipelines. Which AWS CAF perspective covers this work?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Platform"
+      },
+      {
+        "key": "B",
+        "text": "People"
+      },
+      {
+        "key": "C",
+        "text": "Governance"
+      },
+      {
+        "key": "D",
+        "text": "Business"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "Control Tower দিয়ে মাল্টি-অ্যাকাউন্ট ল্যান্ডিং জোন ও নেটওয়ার্ক আর্কিটেকচার তৈরি করা **Platform** পারসপেক্টিভের কাজ।"
+  },
+  {
+    "id": 92,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A systems administrator identifies an EC2 instance whose CPU utilization never exceeds 4% and memory usage never exceeds 10%. Which AWS service uses machine learning to analyze historical resource metrics and recommend smaller, more cost-effective instance types?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS Cost Explorer"
+      },
+      {
+        "key": "B",
+        "text": "AWS Compute Optimizer"
+      },
+      {
+        "key": "C",
+        "text": "AWS Budgets"
+      },
+      {
+        "key": "D",
+        "text": "AWS Pricing Calculator"
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "মেশিন লার্নিং ব্যবহার করে ৪% CPU চলা সার্ভার ছোট করার পরামর্শ দেওয়ার টুল হলো **AWS Compute Optimizer**।"
+  },
+  {
+    "id": 93,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "When reading scenario questions on the AWS Certified Cloud Practitioner exam, which phrase serves as the direct trigger for selecting \"Economies of Scale\"?",
+    "options": [
+      {
+        "key": "A",
+        "text": "\"Deploying across multiple Availability Zones\""
+      },
+      {
+        "key": "B",
+        "text": "\"Aggregating usage across hundreds of thousands of customers in the cloud\""
+      },
+      {
+        "key": "C",
+        "text": "\"Scaling out instances based on CPU utilization alarms\""
+      },
+      {
+        "key": "D",
+        "text": "\"Decreasing time to market for new software releases\""
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "প্রশ্নে যখনই *\"Aggregating usage across hundreds of thousands of customers\"* কথাটি দেখবেন, তখনই উত্তর হবে **Economies of Scale**।"
+  },
+  {
+    "id": 94,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A software team implements AWS IAM least-privilege policies, enables multi-factor authentication (MFA) on all administrator accounts, and encrypts all Amazon S3 buckets at rest. Which pillar does this architectural design address?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Security"
+      },
+      {
+        "key": "B",
+        "text": "Reliability"
+      },
+      {
+        "key": "C",
+        "text": "Operational Excellence"
+      },
+      {
+        "key": "D",
+        "text": "Performance Efficiency"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "IAM Least-privilege, MFA এবং S3 এনক্রিপশন সরাসরি **Security** পিলারের অংশ।"
+  },
+  {
+    "id": 95,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "What is the core difference between the **Operational Excellence** pillar and the **Reliability** pillar?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Operational Excellence focuses on team processes, deployment pipelines, runbooks, and people; Reliability focuses on the technical architecture recovering automatically from disruption."
+      },
+      {
+        "key": "B",
+        "text": "Operational Excellence applies only to development environments; Reliability applies to production."
+      },
+      {
+        "key": "C",
+        "text": "Operational Excellence is a console tool; Reliability is a whitepaper."
+      },
+      {
+        "key": "D",
+        "text": "Operational Excellence is handled by AWS support; Reliability is handled by AWS security."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Operational Excellence** হলো টিমের কাজের প্রক্রিয়া ও রানবুক; আর **Reliability** হলো মানুষের হস্তক্ষেপ ছাড়াই আর্কিটেকচারের অটো-রিকভারি ক্ষমতা।"
+  },
+  {
+    "id": 96,
+    "module": "Module 2: AWS Well-Architected Framework",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "How does **AWS Trusted Advisor** differ from the **AWS Well-Architected Tool**?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Trusted Advisor continuously and automatically inspects your live AWS environment against best practices; the Well-Architected Tool is a user-driven, questionnaire-based review of architecture."
+      },
+      {
+        "key": "B",
+        "text": "Trusted Advisor is only available to Free Tier users; the Well-Architected Tool requires an Enterprise Support plan."
+      },
+      {
+        "key": "C",
+        "text": "Trusted Advisor only evaluates EC2 instances; the Well-Architected Tool only evaluates S3 buckets."
+      },
+      {
+        "key": "D",
+        "text": "Trusted Advisor cannot evaluate security configurations."
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "**Trusted Advisor** লাইভ অ্যাকাউন্ট স্বয়ংক্রিয়ভাবে স্ক্যান করে; আর **Well-Architected Tool** হলো প্রশ্নমালা-ভিত্তিক ম্যানুয়াল রিভিউ।"
+  },
+  {
+    "id": 97,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "A multinational enterprise publishes an annual sustainability report showing that migrating computing workloads to energy-efficient AWS data centers reduced corporate greenhouse gas emissions and electricity consumption by 65%. Which official AWS CAF business outcome is achieved?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Improved ESG performance"
+      },
+      {
+        "key": "B",
+        "text": "Reduced business risk"
+      },
+      {
+        "key": "C",
+        "text": "Increased revenue"
+      },
+      {
+        "key": "D",
+        "text": "Platform modernization"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "কার্বন নিঃসরণ ও বিদ্যুৎ ব্যবহার ৬৫% কমানো সরাসরি AWS CAF-এর **Improved ESG performance** বিজনেস আউটকাম।"
+  },
+  {
+    "id": 98,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "Why is AWS able to provide lower pay-as-you-go prices to its customers over time?",
+    "options": [
+      {
+        "key": "A",
+        "text": "AWS negotiates fixed prices by matching competitors."
+      },
+      {
+        "key": "B",
+        "text": "AWS aggregates purchasing volume from hundreds of thousands of customers, achieving massive economies of scale."
+      },
+      {
+        "key": "C",
+        "text": "AWS eliminates physical hardware cooling costs entirely."
+      },
+      {
+        "key": "D",
+        "text": "AWS offers unlimited server capacity without physical boundaries."
+      }
+    ],
+    "correctAnswers": [
+      "B"
+    ],
+    "explanation": "লক্ষ লক্ষ গ্রাহকের চাহিদা একত্রিত (Aggregation) হওয়ায় AWS বিশাল **Economies of scale** অর্জন করে এবং দাম কমাতে পারে।"
+  },
+  {
+    "id": 99,
+    "module": "Module 1: Cloud Benefits & Economics",
+    "isMulti": true,
+    "selectCount": 2,
+    "question": "A financial company reviews its development account and identifies 20 EC2 instances running continuously 24/7. Monitoring indicates average CPU utilization is 6%, and developers only access the instances Monday through Friday from 8:00 AM to 6:00 PM. Which TWO cost-optimization actions should the administrator take? (Choose two)",
+    "options": [
+      {
+        "key": "A",
+        "text": "Purchase 3-year all-upfront Reserved Instances immediately."
+      },
+      {
+        "key": "B",
+        "text": "Right-size the instances to smaller instance types based on Compute Optimizer recommendations."
+      },
+      {
+        "key": "C",
+        "text": "Schedule the instances to automatically stop outside working hours and on weekends."
+      },
+      {
+        "key": "D",
+        "text": "Migrate the stateful development instances to Spot Instances."
+      },
+      {
+        "key": "E",
+        "text": "Delete all EBS storage volumes attached to the instances."
+      }
+    ],
+    "correctAnswers": [
+      "B",
+      "C"
+    ],
+    "explanation": "৬% CPU ব্যবহার হওয়ায় **Right-size** করতে হবে, আর অফিস সময়ের বাইরে ব্যবহার না হওয়ায় **Schedule** করে অটোমেটিক Stop রাখতে হবে।"
+  },
+  {
+    "id": 100,
+    "module": "Module 4: AWS Cloud Adoption Framework (CAF)",
+    "isMulti": false,
+    "selectCount": 1,
+    "question": "After successfully proving value through initial cloud pilot projects, an enterprise expands cloud adoption across business units, scales automated landing zones, and ensures organizational benefits are fully realized. Which AWS CAF phase is this?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Scale"
+      },
+      {
+        "key": "B",
+        "text": "Envision"
+      },
+      {
+        "key": "C",
+        "text": "Align"
+      },
+      {
+        "key": "D",
+        "text": "Launch"
+      }
+    ],
+    "correctAnswers": [
+      "A"
+    ],
+    "explanation": "সফল পাইলট প্রজেক্টের পর পুরো প্রতিষ্ঠানে ক্লাউড ছড়িয়ে দেওয়া ও পূর্ণ সুফল নিশ্চিত করা **Scale** ফেজের কাজ।"
+  }
+]
